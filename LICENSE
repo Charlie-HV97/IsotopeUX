@@ -1,0 +1,41 @@
+Isotope (CEHV_DS) Binary License
+Copyright (c) 2026 Charlie Herbozo-Vidal. All rights reserved.
+
+1. Grant of License
+Subject to the terms of this License, Charlie Herbozo-Vidal ("Licensor") grants you
+a free, non-exclusive, non-transferable, worldwide, royalty-free license to:
+  a) Download, install, and link the compiled Isotope (CEHV_DS) binary framework
+     (".xcframework") via Swift Package Manager into your personal or commercial
+     applications;
+  b) Distribute the compiled binary as embedded within your compiled end-user
+     applications; and
+  c) Use the accompanying agent configuration files (.cursorrules,
+     cehv_manifest.json) and documentation to build applications using Isotope
+     (CEHV_DS).
+
+2. Restrictions
+Except as expressly permitted above, you may NOT:
+  a) Reverse engineer, decompile, disassemble, or attempt to derive the source
+     code of the compiled binary framework, except to the extent expressly
+     permitted by applicable law;
+  b) Redistribute, sublicense, rent, lease, sell, or repackage Isotope (CEHV_DS)
+     (in whole or in part) as a standalone SDK, framework, UI library, or
+     competing design system; or
+  c) Remove or alter any copyright, trademark, or proprietary notices included
+     with the Software.
+
+3. Ownership
+Isotope (CEHV_DS) is licensed, not sold. Licensor retains all right, title, and
+interest in and to the Software, including all intellectual property rights
+therein. No rights to underlying source code are granted under this License.
+
+4. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+5. Limitation of Liability
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

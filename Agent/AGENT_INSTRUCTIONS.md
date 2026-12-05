@@ -1,6 +1,8 @@
-# CEHV_DS: Agent Integration Guide
+# Isotope (`CEHV_DS`): Agent Integration Guide
 
-This guide explains how to configure AI coding assistants (**Cursor**, **Claude Code**, **GitHub Copilot**, **Xcode Copilot**, and **Antigravity**) to build SwiftUI views using `CEHV_DS` components automatically.
+This guide explains how to configure AI coding assistants (**Cursor**, **Claude Code**, **GitHub Copilot**, **Xcode Copilot**, and **Antigravity**) to build SwiftUI views using **Isotope (`CEHV_DS`)** components automatically.
+
+> **Name & Alias Mapping:** When prompted with **Isotope**, **Isotope DS**, or **CEHV_DS**, agents resolve all three to the `CEHV_DS` Swift module (`import CEHV_DS`).
 
 ---
 

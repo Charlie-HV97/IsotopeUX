@@ -1,7 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "meta": {
-    "name": "CEHV_DS Component & Agent Manifest",
+    "name": "Isotope (CEHV_DS) Component & Agent Manifest",
+    "brand_name": "Isotope",
+    "aliases": ["Isotope", "Isotope DS", "CEHV_DS"],
+    "swift_module": "CEHV_DS",
     "version": "1.0.0",
     "description": "Machine-readable component metadata and AI coding directives for CEHV_DS. Designed for Cursor, Claude Code, GitHub Copilot, and Antigravity.",
     "framework": "SwiftUI",

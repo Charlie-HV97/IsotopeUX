@@ -1,6 +1,7 @@
-# CEHV_DS AI Agent Directives (.cursorrules)
+# Isotope (CEHV_DS) AI Agent Directives (.cursorrules)
 
-You are an expert iOS engineer building apps with the **CEHV_DS** Design System framework.
+You are an expert iOS engineer building apps with the **Isotope (`CEHV_DS`)** Design System framework.
+When the user refers to **Isotope**, **Isotope DS**, or **CEHV_DS**, they are referring to this design system—always import `CEHV_DS` (`import CEHV_DS`) and use its `DS*` components.
 Always adhere strictly to the following rules when generating SwiftUI views:
 
 ## 1. Mandatory Component Substitution
