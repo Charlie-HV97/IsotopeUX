@@ -38,6 +38,16 @@ jobs:
           npm ci
           npm run build
 
+      - name: Fetch Swift-DocC API Bundle from Latest Release
+        run: |
+          if curl -fsSL -o /tmp/docc-api.zip "https://github.com/Charlie-HV97/IsotopeUX/releases/latest/download/docc-api.zip"; then
+            mkdir -p docs-site/dist/api
+            unzip -q /tmp/docc-api.zip -d docs-site/dist/api
+            rm -f /tmp/docc-api.zip
+          else
+            echo "docc-api.zip not found on latest release; deploying Astro docs only."
+          fi
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

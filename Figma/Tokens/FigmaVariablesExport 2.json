@@ -1,0 +1,1613 @@
+{
+  "name": "CEHV_DS Variables",
+  "version": "1.0.0",
+  "collections": [
+    {
+      "name": "Primitives",
+      "modes": [
+        "Value"
+      ],
+      "variables": [
+        {
+          "name": "Colors/Green/Forest/050",
+          "type": "COLOR",
+          "value": "#EAEDE9"
+        },
+        {
+          "name": "Colors/Green/Forest/100",
+          "type": "COLOR",
+          "value": "#D5DBD4"
+        },
+        {
+          "name": "Colors/Green/Forest/200",
+          "type": "COLOR",
+          "value": "#ACB7A8"
+        },
+        {
+          "name": "Colors/Green/Forest/300",
+          "type": "COLOR",
+          "value": "#82937D"
+        },
+        {
+          "name": "Colors/Green/Forest/400",
+          "type": "COLOR",
+          "value": "#596F51"
+        },
+        {
+          "name": "Colors/Green/Forest/500",
+          "type": "COLOR",
+          "value": "#2F4B26"
+        },
+        {
+          "name": "Colors/Green/Forest/600",
+          "type": "COLOR",
+          "value": "#263C1E"
+        },
+        {
+          "name": "Colors/Green/Forest/700",
+          "type": "COLOR",
+          "value": "#1C2D17"
+        },
+        {
+          "name": "Colors/Green/Forest/800",
+          "type": "COLOR",
+          "value": "#131E0F"
+        },
+        {
+          "name": "Colors/Green/Forest/900",
+          "type": "COLOR",
+          "value": "#090F08"
+        },
+        {
+          "name": "Colors/Green/Forest/950",
+          "type": "COLOR",
+          "value": "#050804"
+        },
+        {
+          "name": "Colors/Green/Moss/050",
+          "type": "COLOR",
+          "value": "#F0F8EE"
+        },
+        {
+          "name": "Colors/Green/Moss/100",
+          "type": "COLOR",
+          "value": "#E1F2DE"
+        },
+        {
+          "name": "Colors/Green/Moss/200",
+          "type": "COLOR",
+          "value": "#C4E5BD"
+        },
+        {
+          "name": "Colors/Green/Moss/300",
+          "type": "COLOR",
+          "value": "#A6D99B"
+        },
+        {
+          "name": "Colors/Green/Moss/400",
+          "type": "COLOR",
+          "value": "#89CC7A"
+        },
+        {
+          "name": "Colors/Green/Moss/500",
+          "type": "COLOR",
+          "value": "#6BBF59"
+        },
+        {
+          "name": "Colors/Green/Moss/600",
+          "type": "COLOR",
+          "value": "#569947"
+        },
+        {
+          "name": "Colors/Green/Moss/700",
+          "type": "COLOR",
+          "value": "#407335"
+        },
+        {
+          "name": "Colors/Green/Moss/800",
+          "type": "COLOR",
+          "value": "#2B4C24"
+        },
+        {
+          "name": "Colors/Green/Moss/900",
+          "type": "COLOR",
+          "value": "#152612"
+        },
+        {
+          "name": "Colors/Green/Moss/950",
+          "type": "COLOR",
+          "value": "#0B1309"
+        },
+        {
+          "name": "Colors/Green/Military/050",
+          "type": "COLOR",
+          "value": "#E5E9E5"
+        },
+        {
+          "name": "Colors/Green/Military/100",
+          "type": "COLOR",
+          "value": "#CCD3CC"
+        },
+        {
+          "name": "Colors/Green/Military/200",
+          "type": "COLOR",
+          "value": "#99A799"
+        },
+        {
+          "name": "Colors/Green/Military/300",
+          "type": "COLOR",
+          "value": "#667C66"
+        },
+        {
+          "name": "Colors/Green/Military/400",
+          "type": "COLOR",
+          "value": "#335033"
+        },
+        {
+          "name": "Colors/Green/Military/500",
+          "type": "COLOR",
+          "value": "#002400"
+        },
+        {
+          "name": "Colors/Green/Military/600",
+          "type": "COLOR",
+          "value": "#001D00"
+        },
+        {
+          "name": "Colors/Green/Military/700",
+          "type": "COLOR",
+          "value": "#001600"
+        },
+        {
+          "name": "Colors/Green/Military/800",
+          "type": "COLOR",
+          "value": "#000E00"
+        },
+        {
+          "name": "Colors/Green/Military/900",
+          "type": "COLOR",
+          "value": "#000700"
+        },
+        {
+          "name": "Colors/Green/Military/950",
+          "type": "COLOR",
+          "value": "#000400"
+        },
+        {
+          "name": "Colors/Green/Lime/050",
+          "type": "COLOR",
+          "value": "#F5F9EB"
+        },
+        {
+          "name": "Colors/Green/Lime/100",
+          "type": "COLOR",
+          "value": "#EBF3D8"
+        },
+        {
+          "name": "Colors/Green/Lime/200",
+          "type": "COLOR",
+          "value": "#D7E8B1"
+        },
+        {
+          "name": "Colors/Green/Lime/300",
+          "type": "COLOR",
+          "value": "#C3DC8B"
+        },
+        {
+          "name": "Colors/Green/Lime/400",
+          "type": "COLOR",
+          "value": "#AFD164"
+        },
+        {
+          "name": "Colors/Green/Lime/500",
+          "type": "COLOR",
+          "value": "#9BC53D"
+        },
+        {
+          "name": "Colors/Green/Lime/600",
+          "type": "COLOR",
+          "value": "#7C9E31"
+        },
+        {
+          "name": "Colors/Green/Lime/700",
+          "type": "COLOR",
+          "value": "#5D7625"
+        },
+        {
+          "name": "Colors/Green/Lime/800",
+          "type": "COLOR",
+          "value": "#3E4F18"
+        },
+        {
+          "name": "Colors/Green/Lime/900",
+          "type": "COLOR",
+          "value": "#1F270C"
+        },
+        {
+          "name": "Colors/Green/Lime/950",
+          "type": "COLOR",
+          "value": "#101406"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/050",
+          "type": "COLOR",
+          "value": "#FEFCED"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/100",
+          "type": "COLOR",
+          "value": "#FFFADB"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/200",
+          "type": "COLOR",
+          "value": "#FEF5B7"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/300",
+          "type": "COLOR",
+          "value": "#FEF194"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/400",
+          "type": "COLOR",
+          "value": "#FDEC70"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/500",
+          "type": "COLOR",
+          "value": "#FDE74C"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/600",
+          "type": "COLOR",
+          "value": "#CAB93D"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/700",
+          "type": "COLOR",
+          "value": "#988B2E"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/800",
+          "type": "COLOR",
+          "value": "#655C1E"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/900",
+          "type": "COLOR",
+          "value": "#332E0F"
+        },
+        {
+          "name": "Colors/Yellow/Lemon/950",
+          "type": "COLOR",
+          "value": "#191708"
+        },
+        {
+          "name": "Colors/Blue/Sky/050",
+          "type": "COLOR",
+          "value": "#EEF8FD"
+        },
+        {
+          "name": "Colors/Blue/Sky/100",
+          "type": "COLOR",
+          "value": "#DEF2FB"
+        },
+        {
+          "name": "Colors/Blue/Sky/200",
+          "type": "COLOR",
+          "value": "#BDE6F7"
+        },
+        {
+          "name": "Colors/Blue/Sky/300",
+          "type": "COLOR",
+          "value": "#9DD9F3"
+        },
+        {
+          "name": "Colors/Blue/Sky/400",
+          "type": "COLOR",
+          "value": "#7CCDEF"
+        },
+        {
+          "name": "Colors/Blue/Sky/500",
+          "type": "COLOR",
+          "value": "#5BC0EB"
+        },
+        {
+          "name": "Colors/Blue/Sky/600",
+          "type": "COLOR",
+          "value": "#499ABC"
+        },
+        {
+          "name": "Colors/Blue/Sky/700",
+          "type": "COLOR",
+          "value": "#37738D"
+        },
+        {
+          "name": "Colors/Blue/Sky/800",
+          "type": "COLOR",
+          "value": "#244D5E"
+        },
+        {
+          "name": "Colors/Blue/Sky/900",
+          "type": "COLOR",
+          "value": "#12262F"
+        },
+        {
+          "name": "Colors/Blue/Sky/950",
+          "type": "COLOR",
+          "value": "#091318"
+        },
+        {
+          "name": "Colors/Blue/Azure/050",
+          "type": "COLOR",
+          "value": "#E5F6FC"
+        },
+        {
+          "name": "Colors/Blue/Azure/100",
+          "type": "COLOR",
+          "value": "#CCEDF9"
+        },
+        {
+          "name": "Colors/Blue/Azure/200",
+          "type": "COLOR",
+          "value": "#99DCF3"
+        },
+        {
+          "name": "Colors/Blue/Azure/300",
+          "type": "COLOR",
+          "value": "#66CAED"
+        },
+        {
+          "name": "Colors/Blue/Azure/400",
+          "type": "COLOR",
+          "value": "#33B9E7"
+        },
+        {
+          "name": "Colors/Blue/Azure/500",
+          "type": "COLOR",
+          "value": "#00A7E1"
+        },
+        {
+          "name": "Colors/Blue/Azure/600",
+          "type": "COLOR",
+          "value": "#0086B4"
+        },
+        {
+          "name": "Colors/Blue/Azure/700",
+          "type": "COLOR",
+          "value": "#006487"
+        },
+        {
+          "name": "Colors/Blue/Azure/800",
+          "type": "COLOR",
+          "value": "#00435A"
+        },
+        {
+          "name": "Colors/Blue/Azure/900",
+          "type": "COLOR",
+          "value": "#00212D"
+        },
+        {
+          "name": "Colors/Blue/Azure/950",
+          "type": "COLOR",
+          "value": "#001117"
+        },
+        {
+          "name": "Colors/Blue/Royal/050",
+          "type": "COLOR",
+          "value": "#E9EAEC"
+        },
+        {
+          "name": "Colors/Blue/Royal/100",
+          "type": "COLOR",
+          "value": "#D4D6D9"
+        },
+        {
+          "name": "Colors/Blue/Royal/200",
+          "type": "COLOR",
+          "value": "#A9ACB4"
+        },
+        {
+          "name": "Colors/Blue/Royal/300",
+          "type": "COLOR",
+          "value": "#7D838E"
+        },
+        {
+          "name": "Colors/Blue/Royal/400",
+          "type": "COLOR",
+          "value": "#525969"
+        },
+        {
+          "name": "Colors/Blue/Royal/500",
+          "type": "COLOR",
+          "value": "#273043"
+        },
+        {
+          "name": "Colors/Blue/Royal/600",
+          "type": "COLOR",
+          "value": "#1F2636"
+        },
+        {
+          "name": "Colors/Blue/Royal/700",
+          "type": "COLOR",
+          "value": "#171D28"
+        },
+        {
+          "name": "Colors/Blue/Royal/800",
+          "type": "COLOR",
+          "value": "#10131B"
+        },
+        {
+          "name": "Colors/Blue/Royal/900",
+          "type": "COLOR",
+          "value": "#080A0D"
+        },
+        {
+          "name": "Colors/Blue/Royal/950",
+          "type": "COLOR",
+          "value": "#040507"
+        },
+        {
+          "name": "Colors/Teal/Pacific/050",
+          "type": "COLOR",
+          "value": "#EBF3F2"
+        },
+        {
+          "name": "Colors/Teal/Pacific/100",
+          "type": "COLOR",
+          "value": "#D8E7E5"
+        },
+        {
+          "name": "Colors/Teal/Pacific/200",
+          "type": "COLOR",
+          "value": "#B1CFCB"
+        },
+        {
+          "name": "Colors/Teal/Pacific/300",
+          "type": "COLOR",
+          "value": "#8AB8B2"
+        },
+        {
+          "name": "Colors/Teal/Pacific/400",
+          "type": "COLOR",
+          "value": "#63A098"
+        },
+        {
+          "name": "Colors/Teal/Pacific/500",
+          "type": "COLOR",
+          "value": "#3C887E"
+        },
+        {
+          "name": "Colors/Teal/Pacific/600",
+          "type": "COLOR",
+          "value": "#306D65"
+        },
+        {
+          "name": "Colors/Teal/Pacific/700",
+          "type": "COLOR",
+          "value": "#24524C"
+        },
+        {
+          "name": "Colors/Teal/Pacific/800",
+          "type": "COLOR",
+          "value": "#183632"
+        },
+        {
+          "name": "Colors/Teal/Pacific/900",
+          "type": "COLOR",
+          "value": "#0C1B19"
+        },
+        {
+          "name": "Colors/Teal/Pacific/950",
+          "type": "COLOR",
+          "value": "#060E0D"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/050",
+          "type": "COLOR",
+          "value": "#FEF1E8"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/100",
+          "type": "COLOR",
+          "value": "#FEE4D3"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/200",
+          "type": "COLOR",
+          "value": "#FDC9A6"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/300",
+          "type": "COLOR",
+          "value": "#FCAF7A"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/400",
+          "type": "COLOR",
+          "value": "#FB944D"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/500",
+          "type": "COLOR",
+          "value": "#FA7921"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/600",
+          "type": "COLOR",
+          "value": "#C8611A"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/700",
+          "type": "COLOR",
+          "value": "#964914"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/800",
+          "type": "COLOR",
+          "value": "#64300D"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/900",
+          "type": "COLOR",
+          "value": "#321807"
+        },
+        {
+          "name": "Colors/Orange/Tangerine/950",
+          "type": "COLOR",
+          "value": "#190C03"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/050",
+          "type": "COLOR",
+          "value": "#FEF4EB"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/100",
+          "type": "COLOR",
+          "value": "#FDE9D7"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/200",
+          "type": "COLOR",
+          "value": "#FAD3AF"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/300",
+          "type": "COLOR",
+          "value": "#F8BE87"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/400",
+          "type": "COLOR",
+          "value": "#F5A85F"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/500",
+          "type": "COLOR",
+          "value": "#F39237"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/600",
+          "type": "COLOR",
+          "value": "#C2752C"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/700",
+          "type": "COLOR",
+          "value": "#925821"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/800",
+          "type": "COLOR",
+          "value": "#613A16"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/900",
+          "type": "COLOR",
+          "value": "#311D0B"
+        },
+        {
+          "name": "Colors/Orange/Pumpkin/950",
+          "type": "COLOR",
+          "value": "#180F06"
+        },
+        {
+          "name": "Colors/Pink/Rose/050",
+          "type": "COLOR",
+          "value": "#FBF0F2"
+        },
+        {
+          "name": "Colors/Pink/Rose/100",
+          "type": "COLOR",
+          "value": "#F8E2E6"
+        },
+        {
+          "name": "Colors/Pink/Rose/200",
+          "type": "COLOR",
+          "value": "#F2C4CD"
+        },
+        {
+          "name": "Colors/Pink/Rose/300",
+          "type": "COLOR",
+          "value": "#EBA7B5"
+        },
+        {
+          "name": "Colors/Pink/Rose/400",
+          "type": "COLOR",
+          "value": "#E5899C"
+        },
+        {
+          "name": "Colors/Pink/Rose/500",
+          "type": "COLOR",
+          "value": "#DE6C83"
+        },
+        {
+          "name": "Colors/Pink/Rose/600",
+          "type": "COLOR",
+          "value": "#B25669"
+        },
+        {
+          "name": "Colors/Pink/Rose/700",
+          "type": "COLOR",
+          "value": "#85414F"
+        },
+        {
+          "name": "Colors/Pink/Rose/800",
+          "type": "COLOR",
+          "value": "#592B34"
+        },
+        {
+          "name": "Colors/Pink/Rose/900",
+          "type": "COLOR",
+          "value": "#2C161A"
+        },
+        {
+          "name": "Colors/Pink/Rose/950",
+          "type": "COLOR",
+          "value": "#160B0D"
+        },
+        {
+          "name": "Colors/Pink/Mauve/050",
+          "type": "COLOR",
+          "value": "#F4E5EA"
+        },
+        {
+          "name": "Colors/Pink/Mauve/100",
+          "type": "COLOR",
+          "value": "#E9CDD5"
+        },
+        {
+          "name": "Colors/Pink/Mauve/200",
+          "type": "COLOR",
+          "value": "#D49AAB"
+        },
+        {
+          "name": "Colors/Pink/Mauve/300",
+          "type": "COLOR",
+          "value": "#BE6882"
+        },
+        {
+          "name": "Colors/Pink/Mauve/400",
+          "type": "COLOR",
+          "value": "#A93558"
+        },
+        {
+          "name": "Colors/Pink/Mauve/500",
+          "type": "COLOR",
+          "value": "#93032E"
+        },
+        {
+          "name": "Colors/Pink/Mauve/600",
+          "type": "COLOR",
+          "value": "#760225"
+        },
+        {
+          "name": "Colors/Pink/Mauve/700",
+          "type": "COLOR",
+          "value": "#58021C"
+        },
+        {
+          "name": "Colors/Pink/Mauve/800",
+          "type": "COLOR",
+          "value": "#3B0112"
+        },
+        {
+          "name": "Colors/Pink/Mauve/900",
+          "type": "COLOR",
+          "value": "#1D0109"
+        },
+        {
+          "name": "Colors/Pink/Mauve/950",
+          "type": "COLOR",
+          "value": "#0F0005"
+        },
+        {
+          "name": "Colors/Brown/Sand/050",
+          "type": "COLOR",
+          "value": "#FBF7F0"
+        },
+        {
+          "name": "Colors/Brown/Sand/100",
+          "type": "COLOR",
+          "value": "#F8F1E3"
+        },
+        {
+          "name": "Colors/Brown/Sand/200",
+          "type": "COLOR",
+          "value": "#F1E2C6"
+        },
+        {
+          "name": "Colors/Brown/Sand/300",
+          "type": "COLOR",
+          "value": "#EBD4AA"
+        },
+        {
+          "name": "Colors/Brown/Sand/400",
+          "type": "COLOR",
+          "value": "#E4C58D"
+        },
+        {
+          "name": "Colors/Brown/Sand/500",
+          "type": "COLOR",
+          "value": "#DDB771"
+        },
+        {
+          "name": "Colors/Brown/Sand/600",
+          "type": "COLOR",
+          "value": "#B1925A"
+        },
+        {
+          "name": "Colors/Brown/Sand/700",
+          "type": "COLOR",
+          "value": "#856E44"
+        },
+        {
+          "name": "Colors/Brown/Sand/800",
+          "type": "COLOR",
+          "value": "#58492D"
+        },
+        {
+          "name": "Colors/Brown/Sand/900",
+          "type": "COLOR",
+          "value": "#2C2517"
+        },
+        {
+          "name": "Colors/Brown/Sand/950",
+          "type": "COLOR",
+          "value": "#16120B"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/050",
+          "type": "COLOR",
+          "value": "#F5ECE5"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/100",
+          "type": "COLOR",
+          "value": "#EDD9CC"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/200",
+          "type": "COLOR",
+          "value": "#DBB399"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/300",
+          "type": "COLOR",
+          "value": "#C88E66"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/400",
+          "type": "COLOR",
+          "value": "#B66833"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/500",
+          "type": "COLOR",
+          "value": "#A44200"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/600",
+          "type": "COLOR",
+          "value": "#833500"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/700",
+          "type": "COLOR",
+          "value": "#622800"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/800",
+          "type": "COLOR",
+          "value": "#421A00"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/900",
+          "type": "COLOR",
+          "value": "#210D00"
+        },
+        {
+          "name": "Colors/Brown/Mahogany/950",
+          "type": "COLOR",
+          "value": "#100700"
+        },
+        {
+          "name": "Colors/Brown/Mud/050",
+          "type": "COLOR",
+          "value": "#F2ECE5"
+        },
+        {
+          "name": "Colors/Brown/Mud/100",
+          "type": "COLOR",
+          "value": "#E5DACC"
+        },
+        {
+          "name": "Colors/Brown/Mud/200",
+          "type": "COLOR",
+          "value": "#CBB599"
+        },
+        {
+          "name": "Colors/Brown/Mud/300",
+          "type": "COLOR",
+          "value": "#B19066"
+        },
+        {
+          "name": "Colors/Brown/Mud/400",
+          "type": "COLOR",
+          "value": "#976B33"
+        },
+        {
+          "name": "Colors/Brown/Mud/500",
+          "type": "COLOR",
+          "value": "#7D4600"
+        },
+        {
+          "name": "Colors/Brown/Mud/600",
+          "type": "COLOR",
+          "value": "#643800"
+        },
+        {
+          "name": "Colors/Brown/Mud/700",
+          "type": "COLOR",
+          "value": "#4B2A00"
+        },
+        {
+          "name": "Colors/Brown/Mud/800",
+          "type": "COLOR",
+          "value": "#321C00"
+        },
+        {
+          "name": "Colors/Brown/Mud/900",
+          "type": "COLOR",
+          "value": "#190E00"
+        },
+        {
+          "name": "Colors/Brown/Mud/950",
+          "type": "COLOR",
+          "value": "#0D0700"
+        },
+        {
+          "name": "Colors/Red/Firetruck/050",
+          "type": "COLOR",
+          "value": "#FFE8E6"
+        },
+        {
+          "name": "Colors/Red/Firetruck/100",
+          "type": "COLOR",
+          "value": "#FFD3CE"
+        },
+        {
+          "name": "Colors/Red/Firetruck/200",
+          "type": "COLOR",
+          "value": "#FFA79E"
+        },
+        {
+          "name": "Colors/Red/Firetruck/300",
+          "type": "COLOR",
+          "value": "#FF7A6D"
+        },
+        {
+          "name": "Colors/Red/Firetruck/400",
+          "type": "COLOR",
+          "value": "#FF4E3D"
+        },
+        {
+          "name": "Colors/Red/Firetruck/500",
+          "type": "COLOR",
+          "value": "#FF220C"
+        },
+        {
+          "name": "Colors/Red/Firetruck/600",
+          "type": "COLOR",
+          "value": "#CC1B0A"
+        },
+        {
+          "name": "Colors/Red/Firetruck/700",
+          "type": "COLOR",
+          "value": "#991407"
+        },
+        {
+          "name": "Colors/Red/Firetruck/800",
+          "type": "COLOR",
+          "value": "#660E05"
+        },
+        {
+          "name": "Colors/Red/Firetruck/900",
+          "type": "COLOR",
+          "value": "#330702"
+        },
+        {
+          "name": "Colors/Red/Firetruck/950",
+          "type": "COLOR",
+          "value": "#1A0301"
+        },
+        {
+          "name": "Colors/Red/Brick/050",
+          "type": "COLOR",
+          "value": "#FCEEEA"
+        },
+        {
+          "name": "Colors/Red/Brick/100",
+          "type": "COLOR",
+          "value": "#FADED6"
+        },
+        {
+          "name": "Colors/Red/Brick/200",
+          "type": "COLOR",
+          "value": "#F5BDAE"
+        },
+        {
+          "name": "Colors/Red/Brick/300",
+          "type": "COLOR",
+          "value": "#EF9B85"
+        },
+        {
+          "name": "Colors/Red/Brick/400",
+          "type": "COLOR",
+          "value": "#EA7A5D"
+        },
+        {
+          "name": "Colors/Red/Brick/500",
+          "type": "COLOR",
+          "value": "#E55934"
+        },
+        {
+          "name": "Colors/Red/Brick/600",
+          "type": "COLOR",
+          "value": "#B7472A"
+        },
+        {
+          "name": "Colors/Red/Brick/700",
+          "type": "COLOR",
+          "value": "#89351F"
+        },
+        {
+          "name": "Colors/Red/Brick/800",
+          "type": "COLOR",
+          "value": "#5C2415"
+        },
+        {
+          "name": "Colors/Red/Brick/900",
+          "type": "COLOR",
+          "value": "#2E120A"
+        },
+        {
+          "name": "Colors/Red/Brick/950",
+          "type": "COLOR",
+          "value": "#170905"
+        },
+        {
+          "name": "Colors/Red/Peach/050",
+          "type": "COLOR",
+          "value": "#FCF0ED"
+        },
+        {
+          "name": "Colors/Red/Peach/100",
+          "type": "COLOR",
+          "value": "#FAE2DC"
+        },
+        {
+          "name": "Colors/Red/Peach/200",
+          "type": "COLOR",
+          "value": "#F5C5B9"
+        },
+        {
+          "name": "Colors/Red/Peach/300",
+          "type": "COLOR",
+          "value": "#F1A997"
+        },
+        {
+          "name": "Colors/Red/Peach/400",
+          "type": "COLOR",
+          "value": "#EC8C74"
+        },
+        {
+          "name": "Colors/Red/Peach/500",
+          "type": "COLOR",
+          "value": "#E76F51"
+        },
+        {
+          "name": "Colors/Red/Peach/600",
+          "type": "COLOR",
+          "value": "#B95941"
+        },
+        {
+          "name": "Colors/Red/Peach/700",
+          "type": "COLOR",
+          "value": "#8B4331"
+        },
+        {
+          "name": "Colors/Red/Peach/800",
+          "type": "COLOR",
+          "value": "#5C2C20"
+        },
+        {
+          "name": "Colors/Red/Peach/900",
+          "type": "COLOR",
+          "value": "#2E1610"
+        },
+        {
+          "name": "Colors/Red/Peach/950",
+          "type": "COLOR",
+          "value": "#170B08"
+        },
+        {
+          "name": "Colors/Red/Ember/050",
+          "type": "COLOR",
+          "value": "#F8EAE8"
+        },
+        {
+          "name": "Colors/Red/Ember/100",
+          "type": "COLOR",
+          "value": "#F2D6D3"
+        },
+        {
+          "name": "Colors/Red/Ember/200",
+          "type": "COLOR",
+          "value": "#E6ADA6"
+        },
+        {
+          "name": "Colors/Red/Ember/300",
+          "type": "COLOR",
+          "value": "#D9847A"
+        },
+        {
+          "name": "Colors/Red/Ember/400",
+          "type": "COLOR",
+          "value": "#CD5B4D"
+        },
+        {
+          "name": "Colors/Red/Ember/500",
+          "type": "COLOR",
+          "value": "#C03221"
+        },
+        {
+          "name": "Colors/Red/Ember/600",
+          "type": "COLOR",
+          "value": "#9A281A"
+        },
+        {
+          "name": "Colors/Red/Ember/700",
+          "type": "COLOR",
+          "value": "#731E14"
+        },
+        {
+          "name": "Colors/Red/Ember/800",
+          "type": "COLOR",
+          "value": "#4D140D"
+        },
+        {
+          "name": "Colors/Red/Ember/900",
+          "type": "COLOR",
+          "value": "#260A07"
+        },
+        {
+          "name": "Colors/Red/Ember/950",
+          "type": "COLOR",
+          "value": "#130503"
+        },
+        {
+          "name": "Colors/Purple/Royal/050",
+          "type": "COLOR",
+          "value": "#EDE9EC"
+        },
+        {
+          "name": "Colors/Purple/Royal/100",
+          "type": "COLOR",
+          "value": "#DDD3DA"
+        },
+        {
+          "name": "Colors/Purple/Royal/200",
+          "type": "COLOR",
+          "value": "#BBA7B4"
+        },
+        {
+          "name": "Colors/Purple/Royal/300",
+          "type": "COLOR",
+          "value": "#987B8F"
+        },
+        {
+          "name": "Colors/Purple/Royal/400",
+          "type": "COLOR",
+          "value": "#764F69"
+        },
+        {
+          "name": "Colors/Purple/Royal/500",
+          "type": "COLOR",
+          "value": "#542344"
+        },
+        {
+          "name": "Colors/Purple/Royal/600",
+          "type": "COLOR",
+          "value": "#431C36"
+        },
+        {
+          "name": "Colors/Purple/Royal/700",
+          "type": "COLOR",
+          "value": "#321529"
+        },
+        {
+          "name": "Colors/Purple/Royal/800",
+          "type": "COLOR",
+          "value": "#220E1B"
+        },
+        {
+          "name": "Colors/Purple/Royal/900",
+          "type": "COLOR",
+          "value": "#11070E"
+        },
+        {
+          "name": "Colors/Purple/Royal/950",
+          "type": "COLOR",
+          "value": "#080407"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/050",
+          "type": "COLOR",
+          "value": "#FEFEFB"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/100",
+          "type": "COLOR",
+          "value": "#FFFEF9"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/200",
+          "type": "COLOR",
+          "value": "#FFFDF3"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/300",
+          "type": "COLOR",
+          "value": "#FEFCEC"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/400",
+          "type": "COLOR",
+          "value": "#FEFBE6"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/500",
+          "type": "COLOR",
+          "value": "#FEFAE0"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/600",
+          "type": "COLOR",
+          "value": "#CBC8B3"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/700",
+          "type": "COLOR",
+          "value": "#989686"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/800",
+          "type": "COLOR",
+          "value": "#66645A"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/900",
+          "type": "COLOR",
+          "value": "#33322D"
+        },
+        {
+          "name": "Colors/Neutrals/Bone/950",
+          "type": "COLOR",
+          "value": "#191916"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/050",
+          "type": "COLOR",
+          "value": "#FFFDFB"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/100",
+          "type": "COLOR",
+          "value": "#FFFCF8"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/200",
+          "type": "COLOR",
+          "value": "#FFF8F1"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/300",
+          "type": "COLOR",
+          "value": "#FFF5EB"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/400",
+          "type": "COLOR",
+          "value": "#FFF1E4"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/500",
+          "type": "COLOR",
+          "value": "#FFEEDD"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/600",
+          "type": "COLOR",
+          "value": "#CCBEB1"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/700",
+          "type": "COLOR",
+          "value": "#998F85"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/800",
+          "type": "COLOR",
+          "value": "#665F58"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/900",
+          "type": "COLOR",
+          "value": "#33302C"
+        },
+        {
+          "name": "Colors/Neutrals/Swiss Coffee/950",
+          "type": "COLOR",
+          "value": "#1A1816"
+        },
+        {
+          "name": "Colors/Green/Sage/050",
+          "type": "COLOR",
+          "value": "#F5F7F4"
+        },
+        {
+          "name": "Colors/Green/Sage/100",
+          "type": "COLOR",
+          "value": "#EDF0EA"
+        },
+        {
+          "name": "Colors/Green/Sage/200",
+          "type": "COLOR",
+          "value": "#DBE1D4"
+        },
+        {
+          "name": "Colors/Green/Sage/300",
+          "type": "COLOR",
+          "value": "#C8D2BF"
+        },
+        {
+          "name": "Colors/Green/Sage/400",
+          "type": "COLOR",
+          "value": "#B6C3A9"
+        },
+        {
+          "name": "Colors/Green/Sage/500",
+          "type": "COLOR",
+          "value": "#A4B494"
+        },
+        {
+          "name": "Colors/Green/Sage/600",
+          "type": "COLOR",
+          "value": "#839076"
+        },
+        {
+          "name": "Colors/Green/Sage/700",
+          "type": "COLOR",
+          "value": "#626C59"
+        },
+        {
+          "name": "Colors/Green/Sage/800",
+          "type": "COLOR",
+          "value": "#42483B"
+        },
+        {
+          "name": "Colors/Green/Sage/900",
+          "type": "COLOR",
+          "value": "#21241E"
+        },
+        {
+          "name": "Colors/Green/Sage/950",
+          "type": "COLOR",
+          "value": "#10120F"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/050",
+          "type": "COLOR",
+          "value": "#F8F9F6"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/100",
+          "type": "COLOR",
+          "value": "#F2F3EF"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/200",
+          "type": "COLOR",
+          "value": "#E5E8DE"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/300",
+          "type": "COLOR",
+          "value": "#D8DCCE"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/400",
+          "type": "COLOR",
+          "value": "#CBD1BD"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/500",
+          "type": "COLOR",
+          "value": "#BEC5AD"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/600",
+          "type": "COLOR",
+          "value": "#989E8A"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/700",
+          "type": "COLOR",
+          "value": "#727668"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/800",
+          "type": "COLOR",
+          "value": "#4C4F45"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/900",
+          "type": "COLOR",
+          "value": "#262723"
+        },
+        {
+          "name": "Colors/Neutrals/Ivory/950",
+          "type": "COLOR",
+          "value": "#131411"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/White",
+          "type": "COLOR",
+          "value": "#FFFFFF"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/100",
+          "type": "COLOR",
+          "value": "#F6F6F6"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/200",
+          "type": "COLOR",
+          "value": "#EDEDED"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/300",
+          "type": "COLOR",
+          "value": "#E3E3E3"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/400",
+          "type": "COLOR",
+          "value": "#DADADA"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/500",
+          "type": "COLOR",
+          "value": "#D1D1D1"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/600",
+          "type": "COLOR",
+          "value": "#A7A7A7"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/700",
+          "type": "COLOR",
+          "value": "#7D7D7D"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/800",
+          "type": "COLOR",
+          "value": "#545454"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/900",
+          "type": "COLOR",
+          "value": "#2A2A2A"
+        },
+        {
+          "name": "Colors/Neutrals/True Neutral/Black",
+          "type": "COLOR",
+          "value": "#000000"
+        },
+        {
+          "name": "Spacing/100",
+          "type": "FLOAT",
+          "value": 8
+        },
+        {
+          "name": "Spacing/200",
+          "type": "FLOAT",
+          "value": 12
+        },
+        {
+          "name": "Spacing/300",
+          "type": "FLOAT",
+          "value": 16
+        },
+        {
+          "name": "Spacing/400",
+          "type": "FLOAT",
+          "value": 20
+        },
+        {
+          "name": "Spacing/500",
+          "type": "FLOAT",
+          "value": 24
+        },
+        {
+          "name": "Spacing/600",
+          "type": "FLOAT",
+          "value": 36
+        },
+        {
+          "name": "Spacing/700",
+          "type": "FLOAT",
+          "value": 40
+        },
+        {
+          "name": "Spacing/800",
+          "type": "FLOAT",
+          "value": 48
+        },
+        {
+          "name": "Spacing/900",
+          "type": "FLOAT",
+          "value": 56
+        },
+        {
+          "name": "Spacing/950",
+          "type": "FLOAT",
+          "value": 72
+        },
+        {
+          "name": "Spacing/000",
+          "type": "FLOAT",
+          "value": 0
+        },
+        {
+          "name": "Spacing/025",
+          "type": "FLOAT",
+          "value": 2
+        },
+        {
+          "name": "Spacing/050",
+          "type": "FLOAT",
+          "value": 4
+        },
+        {
+          "name": "Spacing/075",
+          "type": "FLOAT",
+          "value": 6
+        },
+        {
+          "name": "Spacing/150",
+          "type": "FLOAT",
+          "value": 10
+        },
+        {
+          "name": "Spacing/250",
+          "type": "FLOAT",
+          "value": 14
+        },
+        {
+          "name": "Spacing/550",
+          "type": "FLOAT",
+          "value": 32
+        },
+        {
+          "name": "Spacing/925",
+          "type": "FLOAT",
+          "value": 64
+        },
+        {
+          "name": "Spacing/minTouchTarget",
+          "type": "FLOAT",
+          "value": 44
+        },
+        {
+          "name": "Radius/none",
+          "type": "FLOAT",
+          "value": 0
+        },
+        {
+          "name": "Radius/r2",
+          "type": "FLOAT",
+          "value": 2
+        },
+        {
+          "name": "Radius/r4",
+          "type": "FLOAT",
+          "value": 4
+        },
+        {
+          "name": "Radius/r6",
+          "type": "FLOAT",
+          "value": 6
+        },
+        {
+          "name": "Radius/r8",
+          "type": "FLOAT",
+          "value": 8
+        },
+        {
+          "name": "Radius/r12",
+          "type": "FLOAT",
+          "value": 12
+        },
+        {
+          "name": "Radius/r16",
+          "type": "FLOAT",
+          "value": 16
+        },
+        {
+          "name": "Radius/r24",
+          "type": "FLOAT",
+          "value": 24
+        },
+        {
+          "name": "Radius/r32",
+          "type": "FLOAT",
+          "value": 32
+        },
+        {
+          "name": "Radius/r36",
+          "type": "FLOAT",
+          "value": 36
+        },
+        {
+          "name": "Radius/r48",
+          "type": "FLOAT",
+          "value": 48
+        },
+        {
+          "name": "Radius/r72",
+          "type": "FLOAT",
+          "value": 72
+        },
+        {
+          "name": "Radius/pill",
+          "type": "FLOAT",
+          "value": 9999
+        }
+      ]
+    },
+    {
+      "name": "Semantics",
+      "modes": [
+        "Default",
+        "FinTech",
+        "Botanical"
+      ],
+      "variables": []
+    }
+  ]
+}
