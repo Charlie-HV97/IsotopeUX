@@ -1,0 +1,105 @@
+---
+import DocsLayout from '../layouts/DocsLayout.astro';
+import initializers from '../data/initializers.json';
+
+interface InitializerItem {
+  name: string;
+  level: string;
+  snippet: string;
+}
+
+const items = initializers as InitializerItem[];
+---
+
+<DocsLayout title="Components & Initializers — Isotope Docs">
+  <h1>Components &amp; Initializers</h1>
+  <p class="lead">
+    All {items.length} components and their public SwiftUI initializers, extracted directly from <code>IsotopeUX</code>.
+  </p>
+
+  <input
+    class="search-input"
+    id="component-search"
+    type="search"
+    placeholder="Filter components (e.g. DSButton, DSCard, DSSlider)..."
+  />
+
+  <div class="filter-bar" id="level-filters">
+    <button class="filter-chip active" data-level="all" type="button">All ({items.length})</button>
+    <button class="filter-chip" data-level="atom" type="button">Atoms</button>
+    <button class="filter-chip" data-level="molecule" type="button">Molecules</button>
+    <button class="filter-chip" data-level="organism" type="button">Organisms</button>
+    <button class="filter-chip" data-level="template" type="button">Templates</button>
+    <button class="filter-chip" data-level="page" type="button">Pages</button>
+  </div>
+
+  <div id="component-list">
+    {items.map((item) => (
+      <div
+        class="card component-card"
+        id={item.name}
+        data-name={item.name.toLowerCase()}
+        data-level={item.level}
+        data-snippet={item.snippet.toLowerCase()}
+        style="margin-bottom: 14px;"
+      >
+        <div class="card-title">
+          <a href={`#${item.name}`}><code>{item.name}</code></a>
+          <span class="tag">{item.level}</span>
+        </div>
+        <div class="code-wrap" style="margin: 8px 0 0;">
+          <button class="copy-btn" data-copy-target={`comp-${item.name}`}>Copy</button>
+          <pre id={`comp-${item.name}`}>{item.snippet}</pre>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <p id="empty-state" class="muted" style="display: none;">No matching components found.</p>
+
+  <script is:inline>
+    const searchInput = document.getElementById('component-search');
+    const filterButtons = document.querySelectorAll('#level-filters .filter-chip');
+    const cards = document.querySelectorAll('.component-card');
+    const emptyState = document.getElementById('empty-state');
+
+    let activeLevel = 'all';
+    let query = '';
+
+    function applyFilters() {
+      let visibleCount = 0;
+      const q = query.trim().toLowerCase();
+
+      cards.forEach((card) => {
+        const level = card.getAttribute('data-level') || '';
+        const name = card.getAttribute('data-name') || '';
+        const snippet = card.getAttribute('data-snippet') || '';
+
+        const matchLevel = activeLevel === 'all' || level === activeLevel;
+        const matchQuery = !q || name.includes(q) || snippet.includes(q);
+        const show = matchLevel && matchQuery;
+
+        card.style.display = show ? 'block' : 'none';
+        if (show) visibleCount += 1;
+      });
+
+      if (emptyState) {
+        emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+      }
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeLevel = btn.getAttribute('data-level') || 'all';
+        applyFilters();
+      });
+    });
+
+    searchInput?.addEventListener('input', (e) => {
+      query = e.target.value || '';
+      applyFilters();
+    });
+  </script>
+</DocsLayout>

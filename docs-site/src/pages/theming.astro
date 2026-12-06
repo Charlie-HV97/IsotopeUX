@@ -1,0 +1,168 @@
+---
+import DocsLayout from '../layouts/DocsLayout.astro';
+---
+
+<DocsLayout title="Theming & BrandTheme — Isotope Docs">
+  <h1>Theming &amp; BrandTheme</h1>
+  <p class="lead">
+    Theming lives at the SwiftUI environment level. Swap an entire brand palette, typography pairing, corner radius scale,
+    and motion curve without rewriting views.
+  </p>
+
+  <div class="swatch-row" role="list" aria-label="Isotope Risograph Ink Palette">
+    <span class="swatch" role="listitem"><span class="swatch-dot" style="background: #0D3B4C;"></span> Petrol #0D3B4C</span>
+    <span class="swatch" role="listitem"><span class="swatch-dot" style="background: #E56B4E;"></span> Coral #E56B4E</span>
+    <span class="swatch" role="listitem"><span class="swatch-dot" style="background: #5499C7;"></span> Sky #5499C7</span>
+    <span class="swatch" role="listitem"><span class="swatch-dot" style="background: #A8CBB7;"></span> Sage #A8CBB7</span>
+    <span class="swatch" role="listitem"><span class="swatch-dot" style="background: #F3EFE6;"></span> Riso Paper #F3EFE6</span>
+  </div>
+
+  <div class="theme-stage" aria-label="Interactive BrandTheme Preview">
+    <div class="theme-stage-bar">
+      <span class="muted"><strong>Interactive Preview:</strong> Switch active <code>.brandTheme(...)</code></span>
+      <div class="filter-bar" style="margin: 0;" id="theme-picker">
+        <button class="filter-chip active" data-theme="riso" type="button">RisoPress</button>
+        <button class="filter-chip" data-theme="atelier" type="button">AtelierBlue</button>
+        <button class="filter-chip" data-theme="botanical" type="button">Botanical</button>
+        <button class="filter-chip" data-theme="signal" type="button">SignalCoral</button>
+        <button class="filter-chip" data-theme="monolith" type="button">Monolith</button>
+      </div>
+    </div>
+    <div class="theme-stage-body">
+      <button
+        id="preview-primary"
+        class="ds-preview-btn"
+        type="button"
+        style="background: #0D3B4C; color: #FAF8F3; border-radius: 10px;"
+      >
+        Save Changes
+      </button>
+      <button
+        id="preview-secondary"
+        class="ds-preview-btn"
+        type="button"
+        style="background: transparent; color: #0D3B4C; border-color: #0D3B4C; border-radius: 10px;"
+      >
+        Secondary Action
+      </button>
+      <span id="preview-meta" class="muted" style="font-family: var(--font-mono); font-size: 0.8rem;">
+        RisoPress · Petrol #0D3B4C · Rounded Rect (10pt)
+      </span>
+    </div>
+  </div>
+
+  <h2>Two Ways to Theme</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-eyebrow">01 / Turnkey</div>
+      <div class="card-title"><code>DSBrand</code> + <code>ColorRamp(hex:)</code></div>
+      <p class="muted">
+        Pass your brand hex values into <code>DSBrand</code> to generate an 11-step shade ramp, light/dark surfaces, and
+        WCAG contrast-safe foregrounds automatically.
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">02 / Full Control</div>
+      <div class="card-title"><code>BrandTheme</code> Protocol</div>
+      <p class="muted">
+        Conform to <code>BrandTheme</code> for complete control over custom heading/body fonts, radii, stroke weights,
+        elevations, frosted materials, and motion curves.
+      </p>
+    </div>
+  </div>
+
+  <h2>Example Brand Configurations</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Example Theme</th>
+          <th>Primary Ink &amp; Geometry</th>
+          <th>Character</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>RisoPress</code></td>
+          <td>Petrol <code>#0D3B4C</code> · Rounded Rect (10pt)</td>
+          <td>Warm editorial paper with high-contrast petrol ink</td>
+        </tr>
+        <tr>
+          <td><code>AtelierBlue</code></td>
+          <td>Cobalt <code>#1E40AF</code> · Sharp Square (4pt)</td>
+          <td>Crisp architectural grid with tight corner radii</td>
+        </tr>
+        <tr>
+          <td><code>Botanical</code></td>
+          <td>Deep Pine <code>#1F5E4B</code> · Soft Pill (22pt)</td>
+          <td>Organic, calm surfaces with generous rounding</td>
+        </tr>
+        <tr>
+          <td><code>SignalCoral</code></td>
+          <td>Vermilion <code>#C84B31</code> · Full Pill (999pt)</td>
+          <td>Expressive, high-energy consumer product accent</td>
+        </tr>
+        <tr>
+          <td><code>Monolith</code></td>
+          <td>Graphite <code>#1F2428</code> · Subtle Radius (6pt)</td>
+          <td>Minimal monochrome baseline for neutral tools</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const themes = {
+      riso: {
+        bg: '#0D3B4C',
+        fg: '#FAF8F3',
+        radius: '10px',
+        meta: 'RisoPress · Petrol #0D3B4C · Rounded Rect (10pt)',
+      },
+      atelier: {
+        bg: '#1E40AF',
+        fg: '#FFFFFF',
+        radius: '4px',
+        meta: 'AtelierBlue · Cobalt #1E40AF · Sharp Square (4pt)',
+      },
+      botanical: {
+        bg: '#1F5E4B',
+        fg: '#FAF8F3',
+        radius: '22px',
+        meta: 'Botanical · Deep Pine #1F5E4B · Soft Pill (22pt)',
+      },
+      signal: {
+        bg: '#C84B31',
+        fg: '#FFFFFF',
+        radius: '999px',
+        meta: 'SignalCoral · Vermilion #C84B31 · Full Pill (999pt)',
+      },
+      monolith: {
+        bg: '#1F2428',
+        fg: '#FAF8F3',
+        radius: '6px',
+        meta: 'Monolith · Graphite #1F2428 · Subtle Radius (6pt)',
+      },
+    };
+
+    const primary = document.getElementById('preview-primary');
+    const secondary = document.getElementById('preview-secondary');
+    const meta = document.getElementById('preview-meta');
+
+    document.querySelectorAll('#theme-picker .filter-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#theme-picker .filter-chip').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const t = themes[btn.getAttribute('data-theme') || 'riso'];
+        if (!t || !primary || !secondary || !meta) return;
+        primary.style.background = t.bg;
+        primary.style.color = t.fg;
+        primary.style.borderRadius = t.radius;
+        secondary.style.color = t.bg;
+        secondary.style.borderColor = t.bg;
+        secondary.style.borderRadius = t.radius;
+        meta.textContent = t.meta;
+      });
+    });
+  </script>
+</DocsLayout>

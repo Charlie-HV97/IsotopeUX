@@ -1,0 +1,72 @@
+---
+import DocsLayout from '../layouts/DocsLayout.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const withBase = (path: string) => `${base}${path}`;
+---
+
+<DocsLayout title="Isotope — SwiftUI Design System Documentation">
+  <div class="hero-banner">
+    <img
+      class="hero-media"
+      src={withBase('/images/isotope-hero.jpg')}
+      alt="Isotope — A Themable Atomic Design System for SwiftUI"
+    />
+    <div class="hero-body">
+      <h1>Isotope</h1>
+      <p class="lead" style="margin-bottom: 0;">
+        A themable, accessible-by-default Atomic Design System for SwiftUI (iOS 18+, macOS 15+, visionOS 1+)
+        with Figma Variables parity and an AI-ready manifest.
+      </p>
+      <div class="hero-actions">
+        <a class="pill-btn primary" href={withBase('/getting-started')}>Get Started</a>
+        <a class="pill-btn" href={withBase('/components')}>Browse Initializers</a>
+        <a class="pill-btn" href="https://www.charliehv.design/projects/isotope" target="_blank" rel="noreferrer">
+          Read Case Study ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <h2>Architecture at a Glance</h2>
+  <p class="muted">
+    Isotope enforces a strict Atomic Design hierarchy in Swift 6 so designers learning SwiftUI and engineers shipping
+    production features share one mental model.
+  </p>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Collections (Tokens)</div>
+      <p class="muted">
+        <code>Primitives</code>, <code>Semantics</code>, <code>Typography</code>, <code>Elevation</code>, and <code>DefaultTheme</code>.
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-title">Atoms &amp; Molecules</div>
+      <p class="muted">
+        Accessible primitives (<code>DSButton</code>, <code>DSToggle</code>, <code>DSSlider</code>) composed into
+        reusable units (<code>DSCard</code>, <code>DSFormField</code>, <code>DSAccordion</code>).
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-title">Organisms, Templates &amp; Pages</div>
+      <p class="muted">
+        Domain-ready sections and screen shells including <code>DSPageHeader</code>, <code>DSTable</code>, and <code>ProtoStageShowcase</code>.
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-title">AI-Ready &amp; Accessible</div>
+      <p class="muted">
+        44pt HIG touch targets, WCAG contrast ramps via <code>ColorRamp</code>, and machine-readable rules in <code>Agent/cehv_manifest.json</code>.
+      </p>
+    </div>
+  </div>
+
+  <h2>Quick Install</h2>
+  <div class="code-wrap">
+    <button class="copy-btn" data-copy-target="home-spm">Copy</button>
+    <pre id="home-spm">dependencies: [
+    .package(url: "https://github.com/Charlie-HV97/IsotopeUX.git", from: "1.0.0")
+]</pre>
+  </div>
+</DocsLayout>

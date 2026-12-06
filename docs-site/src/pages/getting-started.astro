@@ -1,0 +1,93 @@
+---
+import DocsLayout from '../layouts/DocsLayout.astro';
+---
+
+<DocsLayout title="Getting Started — Isotope Docs">
+  <h1>Getting Started</h1>
+  <p class="lead">
+    Add Isotope via Swift Package Manager and inject your brand theme and content density at the root of your SwiftUI app.
+  </p>
+
+  <h2>1. Swift Package Manager</h2>
+  <p class="muted">Supports <strong>iOS 18+</strong>, <strong>macOS 15+</strong>, and <strong>visionOS 1+</strong>.</p>
+  <div class="code-wrap">
+    <button class="copy-btn" data-copy-target="gs-spm">Copy</button>
+    <pre id="gs-spm">// Package.swift
+dependencies: [
+    .package(url: "https://github.com/Charlie-HV97/IsotopeUX.git", from: "1.1.0")
+]</pre>
+  </div>
+
+  <h2>2. Environment Injection</h2>
+  <p class="muted">Import <code>IsotopeUX</code> and attach <code>.brandTheme(...)</code> and <code>.contentDensity(...)</code> at the root:</p>
+  <div class="code-wrap">
+    <button class="copy-btn" data-copy-target="gs-app">Copy</button>
+    <pre id="gs-app" is:raw>import SwiftUI
+import IsotopeUX
+
+@main
+struct MyApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+                .brandTheme(DefaultTheme())
+                .contentDensity(.normal)
+        }
+    }
+}</pre>
+  </div>
+
+  <h2>3. First Component</h2>
+  <div class="code-wrap">
+    <button class="copy-btn" data-copy-target="gs-btn">Copy</button>
+    <pre id="gs-btn" is:raw>DSButton("Save Changes", variant: .primary, size: .medium) {
+    saveProfile()
+}</pre>
+  </div>
+
+  <h2>4. Zero Hardcoded Values Rule</h2>
+  <p class="muted">All spacing, radii, strokes, colors, and elevations resolve through the design token hierarchy:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Purpose</th>
+          <th>Prohibited</th>
+          <th>Required Token Pattern</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Spacing &amp; Padding</td>
+          <td><code>.padding(16)</code></td>
+          <td><code>.padding(DSSpacing.md.value(for: density))</code> or <code>Primitives.Spacing.p200</code></td>
+        </tr>
+        <tr>
+          <td>Corner Radii</td>
+          <td><code>.cornerRadius(8)</code></td>
+          <td><code>RoundedRectangle(cornerRadius: theme.radii.button)</code></td>
+        </tr>
+        <tr>
+          <td>Strokes &amp; Borders</td>
+          <td><code>.stroke(Color.gray, lineWidth: 1)</code></td>
+          <td><code>.stroke(semantics.borderDefault, lineWidth: theme.strokes.input)</code></td>
+        </tr>
+        <tr>
+          <td>Colors &amp; Fills</td>
+          <td><code>Color.blue</code></td>
+          <td><code>theme.colors.controlActiveBackground</code> or <code>semantics.surfaceCard</code></td>
+        </tr>
+        <tr>
+          <td>Touch Targets</td>
+          <td>Default bounding box</td>
+          <td><code>ControlDimensions.touchTarget</code> (44pt Apple HIG minimum)</td>
+        </tr>
+        <tr>
+          <td>Shadows &amp; Elevation</td>
+          <td><code>.shadow(color: .black, radius: 5)</code></td>
+          <td><code>.dsEffect(.low, effect: .shadow())</code> or <code>theme.elevations.*</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</DocsLayout>

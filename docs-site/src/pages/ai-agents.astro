@@ -1,0 +1,90 @@
+---
+import DocsLayout from '../layouts/DocsLayout.astro';
+---
+
+<DocsLayout title="AI Agents, ProtoStage & Accessibility — Isotope Docs">
+  <h1>AI Agents, ProtoStage &amp; Accessibility</h1>
+  <p class="lead">
+    No sprint-end modifier checklists. Contrast, motion, type, VoiceOver, and AI governance resolve at the system layer.
+  </p>
+
+  <h2>4 Ways Isotope Builds A11y Into the System</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-eyebrow">01 / Semantics</div>
+      <div class="card-title">Semantic Color &amp; Contrast</div>
+      <p class="muted" style="margin-bottom: 10px;">
+        Light mode, dark mode, <code>onBrand</code> text, and disabled states resolve inside the semantic engine.
+      </p>
+      <div class="code-wrap" style="margin: 0;">
+        <pre is:raw>resolveSemantics(for: scheme)
+onBrand(for: scheme)</pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-eyebrow">02 / Motion</div>
+      <div class="card-title">Reduce Motion Built In</div>
+      <p class="muted" style="margin-bottom: 10px;">
+        Brand motion tokens disable animations automatically when Reduce Motion is enabled.
+      </p>
+      <div class="code-wrap" style="margin: 0;">
+        <pre is:raw>theme.motion.controlToggle
+// auto-disables on Reduce Motion</pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-eyebrow">03 / Typography</div>
+      <div class="card-title">Dynamic Type by Default</div>
+      <p class="muted" style="margin-bottom: 10px;">
+        Every <code>.dsFont()</code> token anchors to SwiftUI's <code>relativeTo:</code> scale so all UI resizes together.
+      </p>
+      <div class="code-wrap" style="margin: 0;">
+        <pre is:raw>Font.custom(name, size: size,
+            relativeTo: .body)</pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-eyebrow">04 / Touch &amp; Labels</div>
+      <div class="card-title">44pt Floor &amp; Required Labels</div>
+      <p class="muted" style="margin-bottom: 10px;">
+        HIG 44×44pt hit targets and mandatory icon labels are enforced at compile time.
+      </p>
+      <div class="code-wrap" style="margin: 0;">
+        <pre is:raw>DSIconButton("magnifyingglass",
+             accessibilityLabel: "Search")</pre>
+      </div>
+    </div>
+  </div>
+
+  <h3>VoiceOver State &amp; Non-Conflicting Actions (<code>DSToggle</code>)</h3>
+  <div class="code-wrap">
+    <button class="copy-btn" data-copy-target="a11y-toggle">Copy</button>
+    <pre id="a11y-toggle" is:raw>.accessibilityElement(children: .ignore)
+.accessibilityLabel(label ?? "Switch")
+.accessibilityValue(isLoading ? "Loading" : (isOn ? "On" : "Off"))
+.accessibilityAddTraits(effectiveDisabled ? [] : .isToggle)</pre>
+  </div>
+
+  <h2>AI Agents &amp; ProtoStage</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-eyebrow">Governance</div>
+      <div class="card-title">Agent-Native Manifest</div>
+      <p class="muted">
+        Point Cursor, Claude Code, Copilot, or Antigravity to <code>Agent/AGENT_INSTRUCTIONS.md</code> and
+        <code>Agent/cehv_manifest.json</code> so generated SwiftUI views use real Isotope tokens and initializers.
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">Prototyping</div>
+      <div class="card-title">ProtoStage Integration</div>
+      <p class="muted">
+        Use <code>Examples/ProtoStageShowcase.swift</code> (via the <code>IsotopeUX_Demos</code> product) to test
+        interactive flows, density scaling, and real states before locking designs.
+      </p>
+    </div>
+  </div>
+</DocsLayout>

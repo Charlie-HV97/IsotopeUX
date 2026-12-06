@@ -1,0 +1,427 @@
+[
+  {
+    "name": "DSAvatar",
+    "level": "atom",
+    "snippet": "DSAvatar.init(\n    image: Image? = nil,\n    name: String? = nil,\n    size: DSAvatarSize = .medium,\n    presence: DSConnectedStatus? = nil,\n    hasBorder: Bool = true\n)"
+  },
+  {
+    "name": "DSButton",
+    "level": "atom",
+    "snippet": "DSButton.init(\n    _ buttonText: String,\n    variant: ButtonVariant = .primary,\n    size: ButtonSize = .medium,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = nil,\n    isDisabled: Bool = false,\n    action: @escaping () -> Void = {}\n)"
+  },
+  {
+    "name": "DSCalendarDayCell",
+    "level": "atom",
+    "snippet": "DSCalendarDayCell.init(\n    date: Date,\n    selectionState: DSCalendarSelectionState = .none,\n    isToday: Bool = false,\n    isCurrentMonth: Bool = true,\n    isDisabled: Bool = false,\n    action: @escaping () -> Void\n)"
+  },
+  {
+    "name": "DSCell",
+    "level": "atom",
+    "snippet": "DSCell.init(\n    alignment: Alignment = .leading,\n    lineLimit: Int? = 1,\n    truncationMode: Text.TruncationMode = .tail,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Content == Text)\nDSCell.init(\n    _ text: String,\n    alignment: Alignment = .leading\n)\n\n// Convenience (where Content == DSButton)\nDSCell.init(\n    _ text: String,\n    alignment: Alignment = .center,\n    action: @escaping () -> Void = {}\n)\n\n// Convenience (where Content == Text)\nDSCell.init(\n    _ number: Int,\n    alignment: Alignment = .trailing\n)"
+  },
+  {
+    "name": "DSHeaderCell",
+    "level": "atom",
+    "snippet": "DSHeaderCell.init(\n    alignment: Alignment = .center,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Content == EmptyView)\nDSHeaderCell.init(\n    _ title: String? = nil,\n    isSortable: Bool = false,\n    sortDirection: DSSortDirection = .none,\n    alignment: Alignment = .leading,\n    onSort: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSCheckBox",
+    "level": "atom",
+    "snippet": "DSCheckBox.init(isOn: Binding<Bool>, isDisabled: Bool = false)\n\nDSCheckBox.init(selectionStatus: Binding<DSSelectionStatus>, isDisabled: Bool = false)\n\nDSCheckBox.init(_ text: String, subtitle: String? = nil, selectionStatus: Binding<DSSelectionStatus>? = nil, iconPosition: DSIconPosition = .leading, isDisabled: Bool = false)\n\nDSCheckBox.init(_ text: String, subtitle: String? = nil, isOn: Binding<Bool>, iconPosition: DSIconPosition = .leading, isDisabled: Bool = false)\n\nDSCheckBox.init(_ text: String, subtitle: String? = nil, children: Binding<[Bool]>, iconPosition: DSIconPosition = .leading, isDisabled: Bool = false)"
+  },
+  {
+    "name": "DSChip",
+    "level": "atom",
+    "snippet": "DSChip.init(_ text: String, isSelected: Binding<Bool> = .constant(false), isDisabled: Bool = false, type: DSChipType = .filter, leadingIcon: String? = nil, remove: Bool = false, onRemove: (() -> Void)? = nil)"
+  },
+  {
+    "name": "DSCodeBox",
+    "level": "atom",
+    "snippet": "DSCodeBox.init(\n    character: String = \"\",\n    isActive: Bool = false,\n    status: DSStatus = .default,\n    isDisabled: Bool = false\n)"
+  },
+  {
+    "name": "DSDivider",
+    "level": "atom",
+    "snippet": "DSDivider.init(\n    _ style: DSDividerStyle = .default,\n    axis: Axis = .horizontal,\n    isAccent: Bool = false\n)"
+  },
+  {
+    "name": "DSDropZone",
+    "level": "atom",
+    "snippet": "DSDropZone.init(_ instruction: String? = nil, status: DSStatus = .default, isDisabled: Bool = false, onDrop: (([URL]) -> Void)? = nil)"
+  },
+  {
+    "name": "DSHelperText",
+    "level": "atom",
+    "snippet": "DSHelperText.init(\n    _ text: String,\n    status: DSStatus = .default,\n    icon: String? = nil,\n    showIcon: Bool = true,\n    isDisabled: Bool = false\n)"
+  },
+  {
+    "name": "DSIconButton",
+    "level": "atom",
+    "snippet": "DSIconButton.init(\n    _ icon: String,\n    accessibilityLabel: String,\n    variant: ButtonVariant = .ghost,\n    size: ButtonSize = .medium,\n    shape: DSIconButtonShape = .circle,\n    isDisabled: Bool = false,\n    action: @escaping () -> Void\n)"
+  },
+  {
+    "name": "DSLink",
+    "level": "atom",
+    "snippet": "DSLink.init(\n    _ title: String,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = nil,\n    variant: DSLinkVariant = .primary,\n    isCurrent: Bool = false,\n    isDisabled: Bool = false,\n    action: (@Sendable () -> Void)? = nil\n)\n\nDSLink.init(\n    _ title: String,\n    url: URL,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = nil,\n    variant: DSLinkVariant = .primary,\n    isCurrent: Bool = false,\n    isDisabled: Bool = false\n)"
+  },
+  {
+    "name": "DSListItem",
+    "level": "atom",
+    "snippet": "DSListItem.init(\n    _ title: String,\n    subtitle: String? = nil,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = nil,\n    isSelected: Bool = false,\n    isDisabled: Bool = false,\n    action: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSNotificationBadge",
+    "level": "atom",
+    "snippet": "DSNotificationBadge.init(_ count: Int? = nil, maxCount: Int = 99)"
+  },
+  {
+    "name": "DSPopover",
+    "level": "atom",
+    "snippet": "DSPopover.init(@ViewBuilder content: () -> Content)\n\nDSPopover.init(\n    _ title: String,\n    subtitle: String? = nil,\n    @ViewBuilder content: () -> Content\n)\n\nDSPopover.init(\n    _ title: String,\n    subtitle: String? = nil,\n    onClose: @escaping @MainActor @Sendable () -> Void,\n    @ViewBuilder content: () -> Content\n)\n\nDSPopover.init(\n    header: DSCardHeader?,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSProgressBar",
+    "level": "atom",
+    "snippet": "DSProgressBar.init(\n    _ label: String? = nil,\n    axis: Axis = .horizontal,\n    trackThickness: CGFloat? = nil\n)\n\nDSProgressBar.init(\n    _ label: String? = nil,\n    value: Double?,\n    in range: ClosedRange<Double> = 0.0...100.0,\n    currentValue: String? = nil,\n    showRanges: Bool = false,\n    showCurrentValue: Bool = false,\n    axis: Axis = .horizontal,\n    trackThickness: CGFloat? = nil\n)\n\n// Convenience\nDSProgressBar.init(\n    _ label: String? = nil,\n    value: Binding<Double>,\n    in range: ClosedRange<Double> = 0.0...100.0,\n    currentValue: String? = nil,\n    showRanges: Bool = false,\n    showCurrentValue: Bool = false,\n    axis: Axis = .horizontal,\n    trackThickness: CGFloat? = nil\n)\n\n// Convenience\nDSProgressBar.init(\n    _ label: String? = nil,\n    value: Binding<Double?>,\n    in range: ClosedRange<Double> = 0.0...100.0,\n    currentValue: String? = nil,\n    showRanges: Bool = false,\n    showCurrentValue: Bool = false,\n    axis: Axis = .horizontal,\n    trackThickness: CGFloat? = nil\n)\n\n// Convenience\nDSProgressBar.init(\n    _ label: String? = nil,\n    value: Int,\n    in range: ClosedRange<Int> = 0...100,\n    currentValue: String? = nil,\n    showRanges: Bool = false,\n    showCurrentValue: Bool = false,\n    axis: Axis = .horizontal,\n    trackThickness: CGFloat? = nil\n)\n\n// Convenience\nDSProgressBar.init(\n    _ label: String? = nil,\n    value: Binding<Int>,\n    in range: ClosedRange<Int> = 0...100,\n    currentValue: String? = nil,\n    showRanges: Bool = false,\n    showCurrentValue: Bool = false,\n    axis: Axis = .horizontal,\n    trackThickness: CGFloat? = nil\n)"
+  },
+  {
+    "name": "DSRadioSelector",
+    "level": "atom",
+    "snippet": "DSRadioSelector.init(_ text: String, subtitle: String? = nil, isOn: Binding<Bool>, iconPosition: DSIconPosition = .leading, isDisabled: Bool = false)\n\nDSRadioSelector.init(_ text: String, subtitle: String? = nil, selectionStatus: Binding<DSSelectionStatus>? = nil, iconPosition: DSIconPosition = .leading, isDisabled: Bool = false)"
+  },
+  {
+    "name": "DSSegment",
+    "level": "atom",
+    "snippet": "DSSegment.init(\n    _ label: String,\n    icon: String? = nil,\n    isOn: Binding<Bool>,\n    isDisabled: Bool = false,\n    isFullWidth: Bool = false,\n    showsIndicator: Bool = true\n)\n\nDSSegment.init(\n    _ label: String,\n    icon: String? = nil,\n    selectionStatus: Binding<DSSelectionStatus>,\n    isDisabled: Bool = false,\n    showsIndicator: Bool = true\n)"
+  },
+  {
+    "name": "DSSlider",
+    "level": "atom",
+    "snippet": "DSSlider.init(\n    value: Binding<Double>,\n    in range: ClosedRange<Double> = 0.0...100.0,\n    step: Double? = nil,\n    axis: Axis = .horizontal,\n    text: String? = nil,\n    minLabel: String? = nil,\n    maxLabel: String? = nil,\n    minIcon: String? = nil,\n    maxIcon: String? = nil,\n    currentLabel: String? = nil,\n    showCurrentLabel: Bool = false,\n    isDisabled: Bool = false,\n    trackThickness: CGFloat? = nil,\n    onEditingChanged: ((Bool) -> Void)? = nil\n)\n\nDSSlider.init(\n    _ text: String,\n    value: Binding<Double>,\n    in range: ClosedRange<Double> = 0.0...100.0,\n    step: Double? = nil,\n    axis: Axis = .horizontal,\n    minLabel: String? = nil,\n    maxLabel: String? = nil,\n    minIcon: String? = nil,\n    maxIcon: String? = nil,\n    currentLabel: String? = nil,\n    showCurrentLabel: Bool = false,\n    isDisabled: Bool = false,\n    trackThickness: CGFloat? = nil,\n    onEditingChanged: ((Bool) -> Void)? = nil\n)\n\n// Convenience\nDSSlider.init(\n    value: Binding<Int>,\n    in range: ClosedRange<Int> = 0...100,\n    step: Int? = 1,\n    axis: Axis = .horizontal,\n    text: String? = nil,\n    minLabel: String? = nil,\n    maxLabel: String? = nil,\n    minIcon: String? = nil,\n    maxIcon: String? = nil,\n    currentLabel: String? = nil,\n    showCurrentLabel: Bool = false,\n    isDisabled: Bool = false,\n    trackThickness: CGFloat? = nil,\n    onEditingChanged: ((Bool) -> Void)? = nil\n)\n\n// Convenience\nDSSlider.init(\n    _ text: String,\n    value: Binding<Int>,\n    in range: ClosedRange<Int> = 0...100,\n    step: Int? = 1,\n    axis: Axis = .horizontal,\n    minLabel: String? = nil,\n    maxLabel: String? = nil,\n    minIcon: String? = nil,\n    maxIcon: String? = nil,\n    currentLabel: String? = nil,\n    showCurrentLabel: Bool = false,\n    isDisabled: Bool = false,\n    trackThickness: CGFloat? = nil,\n    onEditingChanged: ((Bool) -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSStatusBadge",
+    "level": "atom",
+    "snippet": "DSStatusBadge.init(_ status: DSConnectedStatus, size: DSStatusBadgeSize = .medium)"
+  },
+  {
+    "name": "DSStatusTag",
+    "level": "atom",
+    "snippet": "DSStatusTag.init(_ text: String, status: DSStatus = .default, showIcon: Bool = true, icon: String? = nil)"
+  },
+  {
+    "name": "DSStep",
+    "level": "atom",
+    "snippet": "DSStep.init(\n    _ stepName: String? = nil,\n    subtitle: String? = nil,\n    stepNumber: Int? = nil,\n    icon: String? = nil,\n    state: DSStepState,\n    status: DSStatus = .default,\n    isDisabled: Bool = false,\n    axis: Axis = .horizontal,\n    position: DSStepPosition = .middle,\n    showsLabels: Bool = true,\n    action: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSStepper",
+    "level": "atom",
+    "snippet": "DSStepper.init(\n    _ title: String? = nil,\n    subtitle: String? = nil,\n    value: Binding<T>,\n    in range: ClosedRange<T>,\n    step: T,\n    showsValue: Bool = true,\n    isDisabled: Bool = false,\n    format: @escaping (T) -> String = { \"\\($0)\" }\n)\n\n// Convenience (where T == Int)\nDSStepper.init(\n    _ title: String? = nil,\n    subtitle: String? = nil,\n    value: Binding<Int>,\n    in range: ClosedRange<Int> = 0...100,\n    step: Int = 1,\n    showsValue: Bool = true,\n    isDisabled: Bool = false\n)\n\n// Convenience (where T == Double)\nDSStepper.init(\n    _ title: String? = nil,\n    subtitle: String? = nil,\n    value: Binding<Double>,\n    in range: ClosedRange<Double> = 0.0...10.0,\n    step: Double = 0.5,\n    showsValue: Bool = true,\n    isDisabled: Bool = false\n)"
+  },
+  {
+    "name": "DSTextArea",
+    "level": "atom",
+    "snippet": "DSTextArea.init(_ placeholder: String = \"\",\ntext: Binding<String>,\nlabelText: String? = nil,\nhelperText: String? = nil,\nstatus: DSStatus = .default,\nisDisabled: Bool = false,\nmaxLines: Int? = nil)\n\nDSTextArea.init(\n    _ placeholder: String = \"\",\n    text: Binding<String>,\n    labelText: String? = nil,\n    error: (any Error)?,\n    defaultHelperText: String? = nil,\n    isDisabled: Bool = false,\n    maxLines: Int? = nil\n)"
+  },
+  {
+    "name": "DSTextField",
+    "level": "atom",
+    "snippet": "DSTextField.init(\n    _ placeholder: String = \"\",\n    text: Binding<String>,\n    labelText: String? = nil,\n    helperText: String? = nil,\n    status: DSStatus = .default,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = nil,\n    isDisabled: Bool = false,\n    isSecure: Bool = false,\n    onSubmit: (() -> Void)? = nil\n)\n\nDSTextField.init(\n    _ placeholder: String = \"\",\n    text: Binding<String>,\n    labelText: String? = nil,\n    error: (any Error)?,\n    defaultHelperText: String? = nil,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = nil,\n    isDisabled: Bool = false,\n    isSecure: Bool = false,\n    onSubmit: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSToggle",
+    "level": "atom",
+    "snippet": "DSToggle.init(_ label: String? = nil, isOn: Binding<Bool>, isDisabled: Bool = false, isLoading: Bool = false)"
+  },
+  {
+    "name": "DSTooltip",
+    "level": "atom",
+    "snippet": "DSTooltip.init(\n    isInteractible: Bool = false,\n    action: (() -> Void)? = nil,\n    @ViewBuilder label: @escaping () -> DSHelperText\n)\n\nDSTooltip.init(\n    _ text: String,\n    status: DSStatus = .default,\n    icon: String? = nil,\n    isInteractible: Bool = false,\n    action: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSAccordion",
+    "level": "molecule",
+    "snippet": "DSAccordion.init(\n    _ title: String,\n    leadingIcon: String? = nil,\n    headerBackground: Color? = nil,\n    isDisabled: Bool = false,\n    isExpanded: Binding<Bool>,\n    @ViewBuilder content: () -> Content\n)\n\nDSAccordion.init(\n    _ title: String,\n    leadingIcon: String? = nil,\n    headerBackground: Color? = nil,\n    isDisabled: Bool = false,\n    children: Binding<[Bool]>,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Content == EmptyView)\nDSAccordion.init(\n    _ title: String = \"Expand all\",\n    leadingIcon: String? = nil,\n    headerBackground: Color? = nil,\n    isDisabled: Bool = false,\n    children: Binding<[Bool]>\n)"
+  },
+  {
+    "name": "DSActionGroup",
+    "level": "molecule",
+    "snippet": "DSActionGroup.init(@ViewBuilder content: () -> Content)\n\n// Convenience (where Content == AnyView)\nDSActionGroup.init(\n    primary: DSButton,\n    secondary: DSButton? = nil,\n    tertiary: DSButton? = nil\n)"
+  },
+  {
+    "name": "DSAsyncImage",
+    "level": "molecule",
+    "snippet": "DSAsyncImage.init(\n    url: URL?,\n    contentMode: ContentMode = .fill,\n    shape: DSAsyncImageShape = .card,\n    fallbackIcon: String = \"photo\",\n    allowsRetry: Bool = true,\n    accessibilityLabel: String? = nil\n)\n\nDSAsyncImage.init(\n    urlString: String?,\n    contentMode: ContentMode = .fill,\n    shape: DSAsyncImageShape = .card,\n    fallbackIcon: String = \"photo\",\n    allowsRetry: Bool = true,\n    accessibilityLabel: String? = nil\n)"
+  },
+  {
+    "name": "DSBreadcrumbs",
+    "level": "molecule",
+    "snippet": "DSBreadcrumbs.init(items: [DSBreadcrumbItem])\n\nDSBreadcrumbs.init(_ items: DSBreadcrumbItem...)\n\nDSBreadcrumbs.init(url: URL, rootTitle: String = \"Home\")"
+  },
+  {
+    "name": "DSCalendarMonth",
+    "level": "molecule",
+    "snippet": "DSCalendarMonth.init(\n    selectedDate: Binding<Date?>,\n    initialDate: Date? = nil,\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil\n)\n\nDSCalendarMonth.init(\n    selectedRange: Binding<ClosedRange<Date>?>,\n    initialDate: Date? = nil,\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil\n)\n\nDSCalendarMonth.init(\n    initialDate: Date = Date(),\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil\n)\n\n// Convenience\nDSCalendarMonth.init(\n    selectedDate: Binding<Date>,\n    initialDate: Date? = nil,\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil\n)"
+  },
+  {
+    "name": "DSCardFooterSlot",
+    "level": "molecule",
+    "snippet": "DSCardFooterSlot.init(text: String? = nil, actions: DSActionGroup<Actions>? = nil)"
+  },
+  {
+    "name": "DSCardFooter",
+    "level": "molecule",
+    "snippet": "DSCardFooter.init(\n    showsDivider: Bool = true,\n    @ViewBuilder content: () -> Content\n)\n\nDSCardFooter.init(\n    _ text: String,\n    showsDivider: Bool = true\n) where Content == DSCardFooterSlot<EmptyView>"
+  },
+  {
+    "name": "DSCardHeader",
+    "level": "molecule",
+    "snippet": "DSCardHeader.init(\n    _ title: String,\n    subtitle: String? = nil,\n    style: DSCardHeaderStyle = .textOnly,\n    showsDivider: Bool = true\n)\n\nDSCardHeader.init(\n    _ title: String,\n    subtitle: String? = nil,\n    onClose: @escaping @MainActor @Sendable () -> Void,\n    showsDivider: Bool = true\n)"
+  },
+  {
+    "name": "DSCodeInput",
+    "level": "molecule",
+    "snippet": "DSCodeInput.init(\n    input: Binding<String>,\n    length: Int = 6,\n    isSecure: Bool = false,\n    status: DSStatus = .default,\n    isDisabled: Bool = false,\n    animateOnSuccess: Bool = false,\n    accessibilityLabel: String? = nil,\n    accessibilityHint: String? = nil,\n    onComplete: ((String) -> Void)? = nil\n)\n\nDSCodeInput.init(\n    _ length: Int = 6,\n    input: Binding<String>,\n    isSecure: Bool = false,\n    status: DSStatus = .default,\n    isDisabled: Bool = false,\n    animateOnSuccess: Bool = false,\n    accessibilityLabel: String? = nil,\n    accessibilityHint: String? = nil,\n    onComplete: ((String) -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSDateSelector",
+    "level": "molecule",
+    "snippet": "DSDateSelector.init(\n    _ label: String? = nil,\n    selectedDate: Binding<Date?>,\n    placeholder: String = \"Select date...\",\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil,\n    helperText: String? = nil,\n    status: DSStatus = .default,\n    isRequired: Bool = false,\n    isDisabled: Bool = false,\n    allowClear: Bool = true,\n    autoDismissOnSelection: Bool = true\n)\n\nDSDateSelector.init(\n    _ label: String? = nil,\n    selectedRange: Binding<ClosedRange<Date>?>,\n    placeholder: String = \"Select date range...\",\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil,\n    helperText: String? = nil,\n    status: DSStatus = .default,\n    isRequired: Bool = false,\n    isDisabled: Bool = false,\n    allowClear: Bool = true\n)\n\n// Convenience\nDSDateSelector.init(\n    _ label: String? = nil,\n    selectedDate: Binding<Date>,\n    placeholder: String = \"Select date...\",\n    earliestDate: Date? = nil,\n    latestDate: Date? = nil,\n    helperText: String? = nil,\n    status: DSStatus = .default,\n    isRequired: Bool = false,\n    isDisabled: Bool = false,\n    autoDismissOnSelection: Bool = true\n)"
+  },
+  {
+    "name": "DSFileUpload",
+    "level": "molecule",
+    "snippet": "DSFileUpload.init(_ instruction: String? = nil,\n    files: [URL] = [],\n    status: DSStatus = .default,\n    progress: Double? = nil,\n    helperText: String? = nil,\n    onDrop: (([URL]) -> Void)? = nil,\n    onRemove: ((URL) -> Void)? = nil\n)\n\nDSFileUpload.init(_ instruction: String? = nil, files: [URL] = [])"
+  },
+  {
+    "name": "DSFormField",
+    "level": "molecule",
+    "snippet": "DSFormField.init(\n    _ label: String? = nil,\n    isRequired: Bool = false,\n    infoTooltip: String? = nil,\n    helperText: String? = nil,\n    status: DSStatus = .default,\n    characterCount: (current: Int, max: Int)? = nil,\n    isDisabled: Bool = false,\n    isSecure: Bool = false,\n    @ViewBuilder content: () -> Content\n)\n\nDSFormField.init(\n    _ label: String? = nil,\n    isRequired: Bool = false,\n    infoTooltip: String? = nil,\n    error: (any Error)?,\n    defaultHelperText: String? = nil,\n    characterCount: (current: Int, max: Int)? = nil,\n    isDisabled: Bool = false,\n    isSecure: Bool = false,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSList",
+    "level": "molecule",
+    "snippet": "DSList.init(\n    header: String? = nil,\n    footer: String? = nil,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSMenuActionRows",
+    "level": "molecule",
+    "snippet": "DSMenuActionRows.init(actions: [DSMenuAction])"
+  },
+  {
+    "name": "DSMenuButton",
+    "level": "molecule",
+    "snippet": "DSMenuButton.init(\n    _ title: String,\n    variant: ButtonVariant = .primary,\n    size: ButtonSize = .medium,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = \"chevron.down\",\n    isDisabled: Bool = false,\n    @ViewBuilder menuContent: () -> MenuContent\n)\n\nDSMenuButton.init(\n    icon: String,\n    accessibilityLabel: String,\n    variant: ButtonVariant = .ghost,\n    size: ButtonSize = .medium,\n    shape: DSIconButtonShape = .circle,\n    isDisabled: Bool = false,\n    @ViewBuilder menuContent: () -> MenuContent\n)\n\n// Convenience (where MenuContent == DSMenuActionRows)\nDSMenuButton.init(\n    _ title: String,\n    variant: ButtonVariant = .primary,\n    size: ButtonSize = .medium,\n    leadingIcon: String? = nil,\n    trailingIcon: String? = \"chevron.down\",\n    isDisabled: Bool = false,\n    actions: [DSMenuAction]\n)\n\n// Convenience (where MenuContent == DSMenuActionRows)\nDSMenuButton.init(\n    icon: String,\n    accessibilityLabel: String,\n    variant: ButtonVariant = .ghost,\n    size: ButtonSize = .medium,\n    shape: DSIconButtonShape = .circle,\n    isDisabled: Bool = false,\n    actions: [DSMenuAction]\n)"
+  },
+  {
+    "name": "DSMultiSelect",
+    "level": "molecule",
+    "snippet": "DSMultiSelect.init(\n    _ header: String? = nil,\n    options: [T],\n    selection: Binding<Set<T>>,\n    hasParent: Bool = false,\n    parentTitle: String? = \"Select All\",\n    isDisabled: Bool = false,\n    selectionType: DSMultiSelectStyle = .list,\n    alignment: HorizontalAlignment = .leading,\n    title: @escaping (T) -> String = { \"\\($0)\" }\n)\n\n// Convenience (where T: CaseIterable, T.AllCases: RandomAccessCollection)\nDSMultiSelect.init(\n    _ header: String? = nil,\n    selection: Binding<Set<T>>,\n    hasParent: Bool = false,\n    parentTitle: String? = \"Select All\",\n    isDisabled: Bool = false,\n    selectionType: DSMultiSelectStyle = .list,\n    alignment: HorizontalAlignment = .leading,\n    title: @escaping (T) -> String = { \"\\($0)\" }\n)"
+  },
+  {
+    "name": "DSPagination",
+    "level": "molecule",
+    "snippet": "DSPagination.init(\n    pages: Int,\n    currentPage: Binding<Int>,\n    pageStyle: PaginationStyle = .auto\n)"
+  },
+  {
+    "name": "DSHeaderRow",
+    "level": "molecule",
+    "snippet": "DSHeaderRow.init(@ViewBuilder content: () -> Content)"
+  },
+  {
+    "name": "DSRow",
+    "level": "molecule",
+    "snippet": "DSRow.init(\n    isSelected: Bool = false,\n    zebraIndex: Int = 0,\n    onTap: (() -> Void)? = nil,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSFooterRow",
+    "level": "molecule",
+    "snippet": "DSFooterRow.init(@ViewBuilder content: () -> Content)"
+  },
+  {
+    "name": "DSSearchBar",
+    "level": "molecule",
+    "snippet": "DSSearchBar.init(\n    _ placeholder: String = \"Search...\",\n    text: Binding<String>,\n    debounceDelay: Double = 0.3,\n    isDisabled: Bool = false,\n    accessibilityLabel: String? = nil,\n    accessibilityHint: String? = nil,\n    onCancel: (() -> Void)? = nil,\n    onSearch: ((String) -> Void)? = nil,\n    @ViewBuilder filters: () -> Filters\n)\n\n// Convenience (where Filters == EmptyView)\nDSSearchBar.init(\n    _ placeholder: String = \"Search...\",\n    text: Binding<String>,\n    debounceDelay: Double = 0.3,\n    isDisabled: Bool = false,\n    accessibilityLabel: String? = nil,\n    accessibilityHint: String? = nil,\n    onCancel: (() -> Void)? = nil,\n    onSearch: ((String) -> Void)? = nil\n)\n\n// Convenience (where Filters == EmptyView)\nDSSearchBar.init(\n    _ placeholder: String = \"Search...\",\n    text: Binding<String>,\n    debounceDelay: Double = 0.3,\n    isDisabled: Bool = false,\n    accessibilityLabel: String? = nil,\n    accessibilityHint: String? = nil,\n    onCancel: (() -> Void)? = nil,\n    onSearch: @escaping (String) -> Void\n)"
+  },
+  {
+    "name": "DSSection",
+    "level": "molecule",
+    "snippet": "DSSection.init(\n    _ title: String? = nil,\n    description: String? = nil,\n    style: DSSectionStyle = .card,\n    @ViewBuilder content: () -> Content\n)\n\nDSSection.init(\n    title: Text,\n    description: String? = nil,\n    style: DSSectionStyle = .card,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSSegmentedControl",
+    "level": "molecule",
+    "snippet": "DSSegmentedControl.init(options: [T], selection: Binding<T>, isDisabled: Bool = false, title: @escaping (T) -> String = { \"\\($0)\" })\n\n// Convenience (where T: CaseIterable, T.AllCases: RandomAccessCollection)\nDSSegmentedControl.init(\n    selection: Binding<T>,\n    isDisabled: Bool = false,\n    title: @escaping (T) -> String = { \"\\($0)\" }\n)"
+  },
+  {
+    "name": "DSSingleSelect",
+    "level": "molecule",
+    "snippet": "DSSingleSelect.init(\n    _ header: String? = nil,\n    options: [T],\n    selection: Binding<T>,\n    isDisabled: Bool = false,\n    pickerStyle: DSPickerStyle = .list,\n    alignment: HorizontalAlignment = .leading,\n    title: @escaping (T) -> String = { \"\\($0)\" }\n)\n\n// Convenience (where T: CaseIterable, T.AllCases: RandomAccessCollection)\nDSSingleSelect.init(\n    _ header: String? = nil,\n    selection: Binding<T>,\n    isDisabled: Bool = false,\n    pickerStyle: DSPickerStyle = .list,\n    alignment: HorizontalAlignment = .leading,\n    title: @escaping (T) -> String = { \"\\($0)\" }\n)"
+  },
+  {
+    "name": "DSSpeedDial",
+    "level": "molecule",
+    "snippet": "DSSpeedDial.init(\n    _ text: String? = nil,\n    icon: String? = \"plus\",\n    isDisabled: Bool = false,\n    accessibilityLabel: String? = nil,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSFabButton",
+    "level": "molecule",
+    "snippet": "DSFabButton.init(\n    title: String? = nil,\n    isDisabled: Bool = false,\n    defaultIcon: String? = nil,\n    accessibilityLabel: String? = nil,\n    isExpanded: Bool = false,\n    action: @escaping () -> Void\n)"
+  },
+  {
+    "name": "DSSplitButton",
+    "level": "molecule",
+    "snippet": "DSSplitButton.init(\n    _ title: String,\n    variant: ButtonVariant = .primary,\n    size: ButtonSize = .medium,\n    leadingIcon: String? = nil,\n    menuIcon: String = \"chevron.down\",\n    menuAccessibilityLabel: String? = nil,\n    isDisabled: Bool = false,\n    primaryAction: @escaping () -> Void,\n    @ViewBuilder menuContent: () -> MenuContent\n)\n\n// Convenience (where MenuContent == DSMenuActionRows)\nDSSplitButton.init(\n    _ title: String,\n    variant: ButtonVariant = .primary,\n    size: ButtonSize = .medium,\n    leadingIcon: String? = nil,\n    menuIcon: String = \"chevron.down\",\n    menuAccessibilityLabel: String? = nil,\n    isDisabled: Bool = false,\n    actions: [DSMenuAction],\n    primaryAction: @escaping () -> Void\n)"
+  },
+  {
+    "name": "DSStepIndicator",
+    "level": "molecule",
+    "snippet": "DSStepIndicator.init(\n    items: [DSStepItem],\n    currentStep: Binding<Int>,\n    axis: Axis = .horizontal,\n    style: DSStepIndicatorStyle = .auto,\n    isLinear: Bool = true,\n    showsStepNumbers: Bool = true\n)\n\nDSStepIndicator.init(\n    _ items: DSStepItem...,\n    currentStep: Binding<Int>,\n    axis: Axis = .horizontal,\n    style: DSStepIndicatorStyle = .auto,\n    isLinear: Bool = true,\n    showsStepNumbers: Bool = true\n)\n\nDSStepIndicator.init(\n    steps: Int,\n    currentStep: Binding<Int>,\n    axis: Axis = .horizontal,\n    style: DSStepIndicatorStyle = .auto,\n    isLinear: Bool = true,\n    showsStepNumbers: Bool = true\n)"
+  },
+  {
+    "name": "DSSwipeAction",
+    "level": "molecule",
+    "snippet": "DSSwipeAction.init(\n    item: DSSwipeActionItem,\n    width: CGFloat = Primitives.Spacing.p925,\n    onTrigger: @escaping () -> Void\n)"
+  },
+  {
+    "name": "DSTabBar",
+    "level": "molecule",
+    "snippet": "DSTabBar.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    style: DSTabBarStyle = .floating\n)"
+  },
+  {
+    "name": "DSTimePicker",
+    "level": "molecule",
+    "snippet": "DSTimePicker.init(\n    selection: Binding<Date>,\n    placeholder: String = \"Select time...\",\n    in range: ClosedRange<Date> = Date.distantPast...Date.distantFuture,\n    step: Int = 15,\n    pickerStyle: DSTimePickerType = .sliders,\n    isDisabled: Bool = false\n)\n\nDSTimePicker.init(\n    selection: Binding<Date?>,\n    placeholder: String = \"Select time...\",\n    in range: ClosedRange<Date> = Date.distantPast...Date.distantFuture,\n    step: Int = 15,\n    pickerStyle: DSTimePickerType = .sliders,\n    isDisabled: Bool = false\n)"
+  },
+  {
+    "name": "DSTools",
+    "level": "molecule",
+    "snippet": "DSTools.init(\n    _ items: [DSToolItem],\n    size: ButtonSize = .medium,\n    overflowIcon: String = \"ellipsis\",\n    overflowAccessibilityLabel: String = \"More actions\"\n)"
+  },
+  {
+    "name": "DSAccordionList",
+    "level": "organism",
+    "snippet": "DSAccordionList.init(\n    hasExpandAll: Bool = false,\n    parentTitle: String = \"Expand all\",\n    expandedStatus: Binding<[Bool]>? = nil,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSAlert",
+    "level": "organism",
+    "snippet": "DSAlert.init(\n    isPresented: Binding<Bool>,\n    title: String,\n    message: String,\n    primaryAction: DSButton? = nil,\n    secondaryAction: DSButton? = nil,\n    onDismiss: @escaping () -> Void = {}\n)"
+  },
+  {
+    "name": "DSBackground",
+    "level": "organism",
+    "snippet": "DSBackground.init(_ element: BackgroundElement)\n\nDSBackground.init(_ elements: BackgroundElement...)\n\nDSBackground.init(_ elements: [BackgroundElement])"
+  },
+  {
+    "name": "DSCarousel",
+    "level": "organism",
+    "snippet": "DSCarousel.init(\n    _ items: Data,\n    spacing: DSSpacing = .sm,\n    showsArrows: Bool = true,\n    showsIndicator: Bool = true,\n    isAuto: Bool = false,\n    autoScrollInterval: TimeInterval = 4.0,\n    accessibilityLabel: String = \"Carousel\",\n    @ViewBuilder content: @escaping (Data.Element) -> SlideContent\n)\n\nDSCarousel.init(\n    _ items: Data,\n    currentPage: Binding<Int>,\n    spacing: DSSpacing = .sm,\n    showsArrows: Bool = true,\n    showsIndicator: Bool = true,\n    isAuto: Bool = false,\n    autoScrollInterval: TimeInterval = 4.0,\n    accessibilityLabel: String = \"Carousel\",\n    @ViewBuilder content: @escaping (Data.Element) -> SlideContent\n)"
+  },
+  {
+    "name": "DSPaginationIndicator",
+    "level": "organism",
+    "snippet": "DSPaginationIndicator.init(count: Int, currentPage: Binding<Int>)"
+  },
+  {
+    "name": "DSFileUploadModal",
+    "level": "organism",
+    "snippet": "DSFileUploadModal.init(\n    _ label: String,\n    subtitle: String? = nil,\n    files: [URL] = [],\n    constraints: DSUploadConstraints = DSUploadConstraints(),\n    status: DSStatus = .default,\n    progress: Double? = nil,\n    isDisabled: Bool = false,\n    onClose: (@MainActor () -> Void)? = nil,\n    onSubmit: (@MainActor ([URL]) -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSForm",
+    "level": "organism",
+    "snippet": "DSForm.init(\n    _ title: String,\n    isScrollable: Bool = true,\n    pinActionsToBottom: Bool = false,\n    sectionSpacing: DSSpacing = .lg,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder actions: () -> Actions\n)\n\nDSForm.init(\n    isScrollable: Bool = true,\n    pinActionsToBottom: Bool = false,\n    sectionSpacing: DSSpacing = .lg,\n    @ViewBuilder title: () -> Text,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder actions: () -> Actions\n)\n\nDSForm.init(\n    isScrollable: Bool = true,\n    pinActionsToBottom: Bool = false,\n    sectionSpacing: DSSpacing = .lg,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder actions: () -> Actions\n)\n\n// Convenience (where Actions == EmptyView)\nDSForm.init(\n    _ title: String,\n    isScrollable: Bool = true,\n    pinActionsToBottom: Bool = false,\n    sectionSpacing: DSSpacing = .lg,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Actions == EmptyView)\nDSForm.init(\n    isScrollable: Bool = true,\n    pinActionsToBottom: Bool = false,\n    sectionSpacing: DSSpacing = .lg,\n    @ViewBuilder title: () -> Text,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Actions == EmptyView)\nDSForm.init(\n    isScrollable: Bool = true,\n    pinActionsToBottom: Bool = false,\n    sectionSpacing: DSSpacing = .lg,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSHeroBanner",
+    "level": "organism",
+    "snippet": "DSHeroBanner.init(\n    leadingImage: Bool = false,\n    imageWidth: CGFloat? = 120,\n    imageContentMode: ContentMode = .fill,\n    @ViewBuilder media: () -> Media,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Media == Image)\nDSHeroBanner.init(\n    image: Image,\n    leadingImage: Bool = false,\n    imageWidth: CGFloat? = 120,\n    imageContentMode: ContentMode = .fill,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Media == Image)\nDSHeroBanner.init(\n    _ imageName: String,\n    bundle: Bundle? = nil,\n    leadingImage: Bool = false,\n    imageWidth: CGFloat? = 120,\n    imageContentMode: ContentMode = .fill,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Media == EmptyView)\nDSHeroBanner.init(\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSMetricCard",
+    "level": "organism",
+    "snippet": "DSMetricCard.init(\n    _ title: String,\n    value: String,\n    trend: String? = nil,\n    trendStatus: DSStatus? = nil,\n    trendIcon: String? = nil,\n    comparison: String? = nil,\n    action: String? = nil,\n    cardType: DSCardType = .elevated,\n    onAction: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSModal",
+    "level": "organism",
+    "snippet": "DSModal.init(\n    header: DSCardHeader? = nil,\n    footer: DSCardFooter<Footer>? = nil,\n    @ViewBuilder content: () -> Content\n)\n\nDSModal.init(\n    @ViewBuilder header: () -> DSCardHeader,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder footer: () -> DSCardFooter<Footer>\n)\n\nDSModal.init(\n    _ title: String,\n    subtitle: String? = nil,\n    onClose: (@MainActor @Sendable () -> Void)? = nil,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder footer: () -> DSCardFooter<Footer>\n)\n\n// Convenience (where Footer == EmptyView)\nDSModal.init(\n    header: DSCardHeader? = nil,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Footer == EmptyView)\nDSModal.init(\n    _ title: String,\n    subtitle: String? = nil,\n    onClose: (@MainActor @Sendable () -> Void)? = nil,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSNavigationRail",
+    "level": "organism",
+    "snippet": "DSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    layout: DSNavigationRailLayout = .compact,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = false,\n    @ViewBuilder header: () -> Header,\n    @ViewBuilder footer: () -> Footer\n)\n\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    isExpanded: Binding<Bool>,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = true,\n    @ViewBuilder header: () -> Header,\n    @ViewBuilder footer: () -> Footer\n)\n\n// Convenience (where Header == EmptyView, Footer == EmptyView)\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    layout: DSNavigationRailLayout = .compact,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = false\n)\n\n// Convenience (where Header == EmptyView, Footer == EmptyView)\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    isExpanded: Binding<Bool>,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = true\n)\n\n// Convenience (where Footer == EmptyView)\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    layout: DSNavigationRailLayout = .compact,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = false,\n    @ViewBuilder header: () -> Header\n)\n\n// Convenience (where Footer == EmptyView)\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    isExpanded: Binding<Bool>,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = true,\n    @ViewBuilder header: () -> Header\n)\n\n// Convenience (where Header == EmptyView)\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    layout: DSNavigationRailLayout = .compact,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = false,\n    @ViewBuilder footer: () -> Footer\n)\n\n// Convenience (where Header == EmptyView)\nDSNavigationRail.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    isExpanded: Binding<Bool>,\n    placement: DSNavigationRailPlacement = .floating,\n    surface: DSNavigationRailSurface = .automatic,\n    collapsible: Bool = true,\n    @ViewBuilder footer: () -> Footer\n)"
+  },
+  {
+    "name": "DSPageFooter",
+    "level": "organism",
+    "snippet": "DSPageFooter.init(\n    surface: DSPageFooterSurface = .automatic,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder trailing: () -> Trailing\n)\n\n// Convenience (where Trailing == EmptyView)\nDSPageFooter.init(\n    surface: DSPageFooterSurface = .automatic,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSPageHeader",
+    "level": "organism",
+    "snippet": "DSPageHeader.init(\n    _ title: String,\n    subtitle: String? = nil,\n    style: DSPageHeaderStyle = .standard,\n    scrollOffset: CGFloat? = nil,\n    tools: [DSToolItem] = [],\n    searchText: Binding<String>? = nil,\n    searchPlaceholder: String = \"Search\",\n    surface: DSPageHeaderSurface = .automatic,\n    onSearch: ((String) -> Void)? = nil,\n    onClose: (() -> Void)? = nil,\n    onBack: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSPullToRefresh",
+    "level": "organism",
+    "snippet": "DSPullToRefresh.init(\n    isEnabled: Bool = true,\n    style: DSPullToRefreshStyle = .spinner,\n    message: String? = nil,\n    onRefresh: @escaping @MainActor () async -> Void,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSSplitView",
+    "level": "organism",
+    "snippet": "DSSplitView.init(\n    compactColumn: Binding<DSSplitColumn>? = nil,\n    @ViewBuilder sidebar: () -> Sidebar,\n    @ViewBuilder content: () -> Content,\n    @ViewBuilder detail: () -> Detail\n)\n\n// Convenience (where Content == EmptyView)\nDSSplitView.init(\n    compactColumn: Binding<DSSplitColumn>? = nil,\n    @ViewBuilder sidebar: () -> Sidebar,\n    @ViewBuilder detail: () -> Detail\n)"
+  },
+  {
+    "name": "DSStatusBanner",
+    "level": "organism",
+    "snippet": "DSStatusBanner.init(\n    status: DSStatus = .default,\n    title: String? = nil,\n    icon: String? = nil,\n    showIcon: Bool = true,\n    isDismissible: Bool = true,\n    isPresented: Binding<Bool>? = nil,\n    onDismiss: (() -> Void)? = nil,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Content == Text)\nDSStatusBanner.init(\n    _ message: String,\n    status: DSStatus = .default,\n    title: String? = nil,\n    icon: String? = nil,\n    showIcon: Bool = true,\n    isDismissible: Bool = true,\n    isPresented: Binding<Bool>? = nil,\n    onDismiss: (() -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSTable",
+    "level": "organism",
+    "snippet": "DSTable.init(\n    _ data: [RowData],\n    columns: [DSColumn<RowData>],\n    selection: Binding<Set<RowData.ID>>? = nil,\n    isZebra: Bool = true,\n    showsFooter: Bool = true,\n    scrollIndicatorsVisible: Bool = true,\n    minTableWidth: CGFloat? = nil,\n    onSort: ((String, DSSortDirection) -> Void)? = nil,\n    onRowTap: ((RowData) -> Void)? = nil\n)"
+  },
+  {
+    "name": "DSToast",
+    "level": "organism",
+    "snippet": "DSToast.init(\n    _ text: String,\n    status: DSStatus = .default,\n    duration: Double = 3.5,\n    isPresented: Binding<Bool>\n)\n\nDSToast.init(\n    status: DSStatus = .default,\n    text: String,\n    duration: Double = 3.5,\n    isPresented: Binding<Bool>\n)\n\nDSToast.init(\n    item: DSToastItem,\n    isPresented: Binding<Bool>\n)"
+  },
+  {
+    "name": "DSBottomSheet",
+    "level": "template",
+    "snippet": "DSBottomSheet.init(\n    isPresented: Binding<Bool>,\n    resizable: Bool = true,\n    initialDetent: DSDetent? = nil,\n    header: DSCardHeader? = nil,\n    onDismiss: (() -> Void)? = nil,\n    @ViewBuilder content: () -> Content\n)\n\nDSBottomSheet.init(\n    _ title: String,\n    subtitle: String? = nil,\n    isPresented: Binding<Bool>,\n    resizable: Bool = true,\n    initialDetent: DSDetent? = nil,\n    onDismiss: (() -> Void)? = nil,\n    @ViewBuilder content: () -> Content\n)"
+  },
+  {
+    "name": "DSEmptyView",
+    "level": "template",
+    "snippet": "// Convenience (where Actions == EmptyView)\nDSEmptyView.init(\n    _ label: String? = nil,\n    description: String? = nil,\n    icon: String? = \"questionmark.circle.fill\"\n)\n\n// Convenience\nDSEmptyView.init(\n    _ label: String? = nil,\n    description: String? = nil,\n    icon: String? = \"questionmark.circle.fill\",\n    @ViewBuilder actions: () -> Actions\n)"
+  },
+  {
+    "name": "DSOverlay",
+    "level": "template",
+    "snippet": "DSOverlay.init(\n    isPresented: Binding<Bool>,\n    alignment: Alignment = .center,\n    dismissOnScrimTap: Bool = true,\n    transition: AnyTransition? = nil,\n    animation: Animation? = nil,\n    onDismiss: (() -> Void)? = nil,\n    @ViewBuilder content: () -> Modal\n)"
+  },
+  {
+    "name": "DSProgressView",
+    "level": "template",
+    "snippet": "DSProgressView.init(\n    _ loadingMessage: String? = nil,\n    type: ProgressType = .spinner()\n)\n\nDSProgressView.init(\n    _ loadingMessage: String? = nil,\n    progress: Double?,\n    total: Double = 1.0\n)"
+  },
+  {
+    "name": "DSTabView",
+    "level": "template",
+    "snippet": "DSTabView.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    railPlacement: DSNavigationRailPlacement = .floating,\n    railSurface: DSNavigationRailSurface = .automatic,\n    railExpandedByDefault: Bool = false,\n    railCollapsible: Bool = true,\n    footerSurface: DSPageFooterSurface = .transparent,\n    @ViewBuilder floatingAction: () -> FloatingAction,\n    @ViewBuilder railHeader: () -> RailHeader,\n    @ViewBuilder railFooter: () -> RailFooter,\n    @ViewBuilder content: @escaping (Selection) -> TabContent\n)\n\n// Convenience (where FloatingAction == EmptyView, RailHeader == EmptyView, RailFooter == EmptyView)\nDSTabView.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    railPlacement: DSNavigationRailPlacement = .floating,\n    railSurface: DSNavigationRailSurface = .automatic,\n    railExpandedByDefault: Bool = false,\n    railCollapsible: Bool = true,\n    footerSurface: DSPageFooterSurface = .transparent,\n    @ViewBuilder content: @escaping (Selection) -> TabContent\n)\n\n// Convenience (where RailHeader == EmptyView, RailFooter == EmptyView)\nDSTabView.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    railPlacement: DSNavigationRailPlacement = .floating,\n    railSurface: DSNavigationRailSurface = .automatic,\n    railExpandedByDefault: Bool = false,\n    railCollapsible: Bool = true,\n    footerSurface: DSPageFooterSurface = .transparent,\n    @ViewBuilder floatingAction: () -> FloatingAction,\n    @ViewBuilder content: @escaping (Selection) -> TabContent\n)\n\n// Convenience (where FloatingAction == EmptyView)\nDSTabView.init(\n    items: [DSTabItem<Selection>],\n    selection: Binding<Selection>,\n    railPlacement: DSNavigationRailPlacement = .floating,\n    railSurface: DSNavigationRailSurface = .automatic,\n    railExpandedByDefault: Bool = false,\n    railCollapsible: Bool = true,\n    footerSurface: DSPageFooterSurface = .transparent,\n    @ViewBuilder railHeader: () -> RailHeader,\n    @ViewBuilder railFooter: () -> RailFooter,\n    @ViewBuilder content: @escaping (Selection) -> TabContent\n)"
+  },
+  {
+    "name": "DSDefaultPageBackground",
+    "level": "page",
+    "snippet": "DSDefaultPageBackground.init(isVisible: Bool = true)"
+  },
+  {
+    "name": "DSPage",
+    "level": "page",
+    "snippet": "DSPage.init(\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder header: () -> Header,\n    @ViewBuilder footer: () -> Footer,\n    @ViewBuilder background: () -> Background,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Header == EmptyView, Footer == EmptyView, Background == DSDefaultPageBackground)\nDSPage.init(\n    hasBackground: Bool = true,\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Footer == EmptyView, Background == DSDefaultPageBackground)\nDSPage.init(\n    hasBackground: Bool = true,\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder header: () -> Header,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Header == EmptyView, Background == DSDefaultPageBackground)\nDSPage.init(\n    hasBackground: Bool = true,\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder footer: () -> Footer,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Background == DSDefaultPageBackground)\nDSPage.init(\n    hasBackground: Bool = true,\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder header: () -> Header,\n    @ViewBuilder footer: () -> Footer,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Header == EmptyView, Footer == EmptyView)\nDSPage.init(\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder background: () -> Background,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Footer == EmptyView)\nDSPage.init(\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder header: () -> Header,\n    @ViewBuilder background: () -> Background,\n    @ViewBuilder content: () -> Content\n)\n\n// Convenience (where Header == EmptyView)\nDSPage.init(\n    scrolls: Bool = true,\n    spacing: DSSpacing = .sm,\n    pagePadding: DSSpacing = .md,\n    horizontalPadding: DSSpacing = .md,\n    showsIndicators: Bool = true,\n    refreshStyle: DSPullToRefreshStyle = .spinner,\n    refreshMessage: String? = nil,\n    onRefresh: (@MainActor () async -> Void)? = nil,\n    @ViewBuilder footer: () -> Footer,\n    @ViewBuilder background: () -> Background,\n    @ViewBuilder content: () -> Content\n)"
+  }
+]
