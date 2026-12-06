@@ -19,7 +19,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IsotopeUX",
-            url: "https://github.com/Charlie-HV97/IsotopeUX/releases/download/v1.0.0/IsotopeUX.xcframework.zip",
+            url: "https://github.com/Charlie-HV97/IsotopeUX/releases/download/v1.1.0/IsotopeUX.xcframework.zip",
             checksum: "669e6f3578d11203c90aa1cd314c76236a041a438db3fff2d317ca40967dc84e"
         )
     ]
