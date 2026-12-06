@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "meta": {
-    "name": "Isotope (CEHV_DS) Component & Agent Manifest",
+    "name": "Isotope (IsotopeUX) Component & Agent Manifest",
     "brand_name": "Isotope",
-    "aliases": ["Isotope", "Isotope DS", "CEHV_DS"],
-    "swift_module": "CEHV_DS",
+    "aliases": ["Isotope", "Isotope DS", "IsotopeUX"],
+    "swift_module": "IsotopeUX",
     "version": "1.0.0",
-    "description": "Machine-readable component metadata and AI coding directives for CEHV_DS. Designed for Cursor, Claude Code, GitHub Copilot, and Antigravity.",
+    "description": "Machine-readable component metadata and AI coding directives for IsotopeUX. Designed for Cursor, Claude Code, GitHub Copilot, and Antigravity.",
     "framework": "SwiftUI",
     "platforms": ["iOS 18+", "macOS 15+", "visionOS 1+"],
     "distribution": "Pre-compiled XCFramework binary via Swift Package Manager"
@@ -17,7 +17,7 @@
     "protocol": "BrandTheme",
     "color_builder": "ColorRamp(hex: \"#RRGGBB\")",
     "density_modifier": ".contentDensity(.compact | .normal | .comfy)",
-    "directive": "Never hardcode raw system hex colors or Apple default controls. Always resolve to CEHV_DS components and inject the client brand at the app root."
+    "directive": "Never hardcode raw system hex colors or Apple default controls. Always resolve to IsotopeUX components and inject the client brand at the app root."
   },
   "components": {
     "atoms": [

@@ -1,11 +1,10 @@
-# Isotope (CEHV_DS) AI Agent Directives (.cursorrules)
+# IsotopeUX AI Agent Directives (.cursorrules)
 
-You are an expert iOS engineer building apps with the **Isotope (`CEHV_DS`)** Design System framework.
-When the user refers to **Isotope**, **Isotope DS**, or **CEHV_DS**, they are referring to this design system—always import `CEHV_DS` (`import CEHV_DS`) and use its `DS*` components.
+You are an expert iOS engineer building apps with the **IsotopeUX** Design System framework.
 Always adhere strictly to the following rules when generating SwiftUI views:
 
 ## 1. Mandatory Component Substitution
-Never use raw Apple default controls when a CEHV_DS equivalent exists:
+Never use raw Apple default controls when a IsotopeUX equivalent exists:
 - ❌ `Button("Title") { ... }` → ✅ `DSButton("Title", variant: .brand) { ... }`
 - ❌ `Image(systemName:).onTapGesture` → ✅ `DSIconButton(systemName: "...", accessibilityLabel: "...", variant: .ghost) { ... }`
 - ❌ `TextField("Placeholder", text:)` → ✅ `DSTextField("Placeholder", text:)`
@@ -44,5 +43,6 @@ Never use raw Apple default controls when a CEHV_DS equivalent exists:
 - All buttons and interactive controls strictly guarantee a minimum 44pt Apple HIG touch boundary.
 - When generating `DSIconButton`, `accessibilityLabel` is strictly required.
 
-## 5. Machine-Readable Schema Reference
-Refer to `Agent/cehv_manifest.json` for exact parameter lists, initializer signatures, and multi-component composition patterns.
+## 5. Machine-Readable Schema & Initializer Reference
+- Refer to `Agent/isotopeux_manifest.json` for component metadata and multi-component composition patterns.
+- Refer to `Docs/ISOTOPE_INITIALIZERS.md` for the exact, compiler-accurate `public init` and convenience initializer signatures of all `DS*` components.

@@ -1,13 +1,13 @@
-# CEHV_DS Figma Component Suite & Variables Guide
+# IsotopeUX Figma Component Suite & Variables Guide
 
-This directory houses the official **Figma Design Suite Architecture** for CEHV_DS.
+This directory houses the official **Figma Design Suite Architecture** for IsotopeUX.
 It enables product designers, design technologists, and agencies to design using the exact same token hierarchy, variants, and component behaviors as the SwiftUI framework.
 
 ---
 
 ## 1. Core Architecture: Figma Variables with Modes
 
-CEHV_DS achieves true white-label parity in Figma through **Figma Variables** structured into three collections:
+IsotopeUX achieves true white-label parity in Figma through **Figma Variables** structured into three collections:
 
 ```mermaid
 flowchart TD
@@ -58,7 +58,7 @@ Figma component properties strictly match the SwiftUI public API:
 
 ## 3. Figma Code Connect Integration
 
-Figma Code Connect connects your Figma components directly to the SwiftUI binary. When a developer inspects a component in **Figma Dev Mode**, Figma does not display raw CSS or generic SwiftUI—it renders the exact production CEHV_DS call.
+Figma Code Connect connects your Figma components directly to the SwiftUI binary. When a developer inspects a component in **Figma Dev Mode**, Figma does not display raw CSS or generic SwiftUI—it renders the exact production IsotopeUX call.
 
 Code Connect definition files are stored under `Figma/CodeConnect/`.
 To deploy Code Connect mappings:

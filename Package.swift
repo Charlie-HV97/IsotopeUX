@@ -4,7 +4,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "CEHV_DS",
+    name: "IsotopeUX",
     platforms: [
         .iOS(.v18),
         .macOS(.v15),
@@ -12,15 +12,15 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "CEHV_DS",
-            targets: ["CEHV_DS"]
+            name: "IsotopeUX",
+            targets: ["IsotopeUX"]
         )
     ],
     targets: [
         .binaryTarget(
-            name: "CEHV_DS",
-            url: "https://github.com/Charlie-HV97/CEHV_DS/releases/download/v1.0.3/CEHV_DS.xcframework.zip",
-            checksum: "76762c2df1475811a1f8062f9b543b7d31ce250d76d58df2e01a0c220a61ca56"
+            name: "IsotopeUX",
+            url: "https://github.com/Charlie-HV97/IsotopeUX/releases/download/v1.0.0/IsotopeUX.xcframework.zip",
+            checksum: "669e6f3578d11203c90aa1cd314c76236a041a438db3fff2d317ca40967dc84e"
         )
     ]
 )

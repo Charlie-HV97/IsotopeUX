@@ -1,6 +1,6 @@
 import FigmaConnect
 import SwiftUI
-import CEHV_DS
+import IsotopeUX
 
 // MARK: - 1. DSButton Code Connect Mapping
 struct DSButton_Doc: FigmaConnect {

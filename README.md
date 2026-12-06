@@ -1,4 +1,4 @@
-# Isotope (`CEHV_DS`)
+# Isotope (`IsotopeUX`)
 
 **A Themable, Agent-Native Atomic Design System for Apple Ecosystems.**  
 Engineered in Swift 6 for iOS 18+, macOS 15+, and visionOS 1+.
@@ -7,25 +7,25 @@ Engineered in Swift 6 for iOS 18+, macOS 15+, and visionOS 1+.
 [![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20macOS%20%7C%20visionOS-blue.svg?style=flat)](https://developer.apple.com)
 [![License](https://img.shields.io/badge/License-Free%20to%20Use-green.svg?style=flat)](LICENSE)
 
-![Isotope (CEHV_DS) Hero](docs/assets/isotope-hero.png)
+![Isotope (IsotopeUX) Hero](docs/assets/isotope-hero.png)
 
 ---
 
 ## Why Isotope?
 
-**Isotope (`CEHV_DS`)** is built to bridge the gap between Figma and SwiftUI—enforcing an Atomic Design hierarchy (`Collections → Atoms → Molecules → Organisms → Pages`) with turnkey theming and zero inline modifier bloat.
+**Isotope (`IsotopeUX`)** is built to bridge the gap between Figma and SwiftUI—enforcing an Atomic Design hierarchy (`Collections → Atoms → Molecules → Organisms → Pages`) with turnkey theming and zero inline modifier bloat.
 
 - ⚡️ **60+ Production-Ready Components:** Atoms, Molecules, Organisms, and Spatial Containers (Buttons, TextFields, Sliders, OTP inputs, Bento Grids, Bottom Sheets, and more).
 - 🎨 **Themable by Design:** Inject or swap entire brand palettes in 5 lines of code. Single-hex `ColorRamp` builders automatically handle WCAG contrast and lightness normalization.
 - 📦 **Fast Binary Distribution:** Distributed as an optimized, multi-slice `.xcframework` binary—giving client apps instant link times and zero compilation overhead.
-- 🤖 **Agent-Native Architecture:** Ships with `.cursorrules` and `cehv_manifest.json`—allowing Cursor, Claude Code, Copilot, and Antigravity to build compliant screens with zero hallucinations.
+- 🤖 **Agent-Native Architecture:** Ships with `.cursorrules` and `isotopeux_manifest.json`—allowing Cursor, Claude Code, Copilot, and Antigravity to build compliant screens with zero hallucinations.
 - 📐 **Figma Parity:** Matching Figma Variables with Multi-Mode support and Figma Code Connect templates.
 
 ---
 
 ## Ecosystem Links
 
-- **Swift Package:** You're here (`Charlie-HV97/CEHV_DS`)
+- **Swift Package:** You're here (`Charlie-HV97/IsotopeUX`)
 - **Figma Community Library:** *Coming soon*
 - **Case Study & Interactive Walkthrough:** *Coming soon*
 - **ProtoStage Showcase:** *Coming soon*
@@ -39,20 +39,20 @@ Engineered in Swift 6 for iOS 18+, macOS 15+, and visionOS 1+.
 2. Navigate to **File > Add Package Dependencies...**
 3. Enter the repository URL:
    ```text
-   https://github.com/Charlie-HV97/CEHV_DS.git
+   https://github.com/Charlie-HV97/IsotopeUX.git
    ```
-4. Select **Exact Version** or **Up to Next Major** and add `CEHV_DS` to your app target.
+4. Select **Exact Version** or **Up to Next Major** and add `IsotopeUX` to your app target.
 
 ### In `Package.swift`
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Charlie-HV97/CEHV_DS.git", from: "1.0.0")
+    .package(url: "https://github.com/Charlie-HV97/IsotopeUX.git", from: "1.0.0")
 ],
 targets: [
     .target(
         name: "MyApp",
         dependencies: [
-            .product(name: "CEHV_DS", package: "CEHV_DS")
+            .product(name: "IsotopeUX", package: "IsotopeUX")
         ]
     )
 ]
@@ -67,7 +67,7 @@ Create your brand theme using turnkey single-hex color ramps:
 
 ```swift
 import SwiftUI
-import CEHV_DS
+import IsotopeUX
 
 let myBrand = DSBrand(
     id: "acme_fintech",
@@ -123,14 +123,14 @@ struct ContentView: View {
 
 ## 🤖 AI Agent Integration (Cursor, Claude Code, Copilot)
 
-Isotope (`CEHV_DS`) is built from the ground up for AI-driven development.
+Isotope (`IsotopeUX`) is built from the ground up for AI-driven development.
 
 1. Copy `.cursorrules` to the root of your project.
-2. Ensure `Agent/cehv_manifest.json` is included in your workspace.
+2. Ensure `Agent/isotopeux_manifest.json` is included in your workspace.
 3. Prompt your agent:
    > *"Build a checkout review screen using Isotope."*
 
-Your AI assistant will immediately write 100% token-compliant, accessibility-checked code using `CEHV_DS` components without falling back to raw SwiftUI primitives.
+Your AI assistant will immediately write 100% token-compliant, accessibility-checked code using `IsotopeUX` components without falling back to raw SwiftUI primitives.
 
 ---
 
@@ -149,4 +149,4 @@ Have a component request, bug report, or API suggestion? Open an issue in GitHub
 
 ## License
 
-Isotope (`CEHV_DS`) is distributed as a free-to-use binary Swift Package under a [Custom Binary License](LICENSE). See `LICENSE` for full terms.
+Isotope (`IsotopeUX`) is distributed as a free-to-use binary Swift Package under a [Custom Binary License](LICENSE). See `LICENSE` for full terms.

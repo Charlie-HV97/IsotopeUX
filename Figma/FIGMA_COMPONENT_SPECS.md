@@ -1,6 +1,6 @@
-# CEHV_DS Figma Component Construction Blueprint
+# IsotopeUX Figma Component Construction Blueprint
 
-This specification provides the engineering blueprints for constructing the official **CEHV_DS Figma Component Library**.
+This specification provides the engineering blueprints for constructing the official **IsotopeUX Figma Component Library**.
 Every component in Figma must strictly conform to these Auto-Layout, property, and token binding standards.
 
 ---
