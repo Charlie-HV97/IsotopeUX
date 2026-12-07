@@ -3,6 +3,9 @@ name: Deploy Isotope Docs
 on:
   push:
     branches: [main]
+    paths:
+      - 'docs-site/**'
+      - '.github/workflows/deploy-docs.yml'
   workflow_dispatch:
 
 permissions:
