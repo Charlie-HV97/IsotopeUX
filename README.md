@@ -136,6 +136,7 @@ Your AI assistant will immediately write 100% token-compliant, accessibility-che
 
 ## 📐 Figma Suite & Code Connect
 
+- **Figma Community UI Kit (Default Theme):** [Open IsotopeUX in Figma Community](https://www.figma.com/community/file/1711948285616844588) — includes 180 Variables, 80 components (46 variant sets), native Slots, and interactive prototypes.
 - **Figma Variables:** Import `Figma/Tokens/FigmaVariablesExport.json` into Figma to get token parity with multi-mode brand switching.
 - **Code Connect:** Check `Figma/CodeConnect/` to map Figma components directly to production Swift code in Dev Mode.
 
