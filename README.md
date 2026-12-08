@@ -25,10 +25,8 @@ Engineered in Swift 6 for iOS 18+, macOS 15+, and visionOS 1+.
 
 ## Ecosystem Links
 
-- **Swift Package:** You're here (`Charlie-HV97/IsotopeUX`)
-- **Figma Community Library:** *Coming soon*
-- **Case Study & Interactive Walkthrough:** *Coming soon*
-- **ProtoStage Showcase:** *Coming soon*
+- **Swift Package:** You're here (`Charlie-HV97/IsotopeUX`) · [Swift Package Index](https://swiftpackageindex.com/Charlie-HV97/IsotopeUX)
+- **Figma Community Libraries:** [IsotopeUX UI Kit (Default Theme)](https://www.figma.com/community/file/1711948285616844588) · [IsotopeUX — Connecticut Theme](https://www.figma.com/community/file/1711949637698102064)
 
 ---
 
@@ -137,6 +135,7 @@ Your AI assistant will immediately write 100% token-compliant, accessibility-che
 ## 📐 Figma Suite & Code Connect
 
 - **Figma Community UI Kit (Default Theme):** [Open IsotopeUX in Figma Community](https://www.figma.com/community/file/1711948285616844588) — includes 180 Variables, 80 components (46 variant sets), native Slots, and interactive prototypes.
+- **Figma Community Showcase (Connecticut Theme):** [Open Connecticut Theme in Figma Community](https://www.figma.com/community/file/1711949637698102064) — Coastal Elite theme with Swiss Coffee surfaces, Royal & Azure accents, `Readex Pro` + `Fustat` typography, and `Master Icon` instance-swapping.
 - **Figma Variables:** Import `Figma/Tokens/FigmaVariablesExport.json` into Figma to get token parity with multi-mode brand switching.
 - **Code Connect:** Check `Figma/CodeConnect/` to map Figma components directly to production Swift code in Dev Mode.
 
